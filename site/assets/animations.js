@@ -24,17 +24,6 @@
     window.addEventListener('resize', update);
     update();
 
-    // Apparitions au scroll
-    const items = document.querySelectorAll('[data-reveal]');
-    items.forEach(el => { if (el.dataset.delay) el.style.setProperty('--reveal-delay', el.dataset.delay + 'ms'); });
-    if (reduce || !('IntersectionObserver' in window)) {
-        items.forEach(el => el.classList.add('is-visible'));
-    } else {
-        const io = new IntersectionObserver(entries => {
-            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
-        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-        items.forEach(el => io.observe(el));
-    }
 
     // Bouton « Copier » l'e-mail
     document.querySelectorAll('.copy-mail').forEach(btn => {
@@ -200,36 +189,6 @@
         else moveTo(current());
     }
 
-    // Phrase d'accroche découpée en mots (apparition en cascade)
-    document.querySelectorAll('.blur-words').forEach(p => {
-        if (reduce) return;
-        let i = 0;
-        const walk = node => [...node.childNodes].forEach(n => {
-            if (n.nodeType === 3) {
-                const frag = document.createDocumentFragment();
-                n.textContent.split(/(\s+)/).forEach(w => {
-                    if (!w) return;
-                    if (/^\s+$/.test(w)) { frag.append(w); return; }
-                    const s = document.createElement('span'); s.className = 'bw'; s.style.setProperty('--i', i++); s.textContent = w; frag.append(s);
-                });
-                n.replaceWith(frag);
-            } else if (n.nodeType === 1 && n.tagName !== 'SUP') walk(n);
-            else if (n.nodeType === 1) { n.classList.add('bw'); n.style.setProperty('--i', i - 1); }
-        });
-        walk(p);
-    });
 
-    // Ligne qui alterne : mobilité durable, motorisation, gestion de projet
-    document.querySelectorAll('.rotator').forEach(r => {
-        const items = [...r.children];
-        if (reduce || items.length < 2) return;
-        let k = 0;
-        setInterval(() => {
-            const cur = items[k]; k = (k + 1) % items.length; const next = items[k];
-            cur.classList.add('is-out'); cur.classList.remove('is-on');
-            next.classList.remove('is-out'); next.classList.add('is-on');
-            setTimeout(() => cur.classList.remove('is-out'), 650);
-        }, 2600);
-    });
 
 })();
