@@ -39,7 +39,6 @@
         </a>
         <nav aria-label="Navigation principale" class="nav-pill hidden md:flex text-xs text-neutral-400">
             <span class="nav-indicator" aria-hidden="true"></span>
-            <a href="index.html#accueil" class="nav-link">Accueil</a>
             <a href="index.html#about" class="nav-link">Profil</a>
             <a href="index.html#experiences" aria-current="true" class="nav-link is-active">Parcours</a>
             <a href="#contact" class="nav-link">Contact</a>
@@ -53,7 +52,6 @@
         <span class="block w-5 h-[1.5px] bg-paper transition"></span>
     </button>
     <nav id="mobile-menu" aria-label="Menu mobile" inert class="md:hidden fixed inset-0 z-50 bg-paper px-6 pt-28 pb-10 flex flex-col opacity-0 pointer-events-none transition-opacity duration-300">
-        <a href="index.html#accueil" class="flex items-baseline gap-4 py-4 border-b border-neutral-800"><span class="font-serif font-semibold tracking-tight text-4xl text-ink">Accueil</span></a>
         <a href="index.html#about" class="flex items-baseline gap-4 py-4 border-b border-neutral-800"><span class="font-serif font-semibold tracking-tight text-4xl text-ink">Profil</span></a>
         <a href="index.html#experiences" aria-current="true" class="flex items-baseline gap-4 py-4 border-b border-neutral-800"><span class="font-serif font-semibold tracking-tight text-4xl text-ink">Parcours</span></a>
         <a href="#contact" class="flex items-baseline gap-4 py-4 border-b border-neutral-800"><span class="font-serif font-semibold tracking-tight text-4xl text-ink">Contact</span></a>
@@ -69,7 +67,7 @@
             <div class="mt-8 flex items-center justify-between gap-4 text-xs text-neutral-400">
                 <div class="flex items-center gap-3 md:gap-4 min-w-0">
                     <span>Expériences</span>
-                    <span class="w-[2px] h-4 bg-sage shrink-0"></span>
+                    <span class="w-[2px] h-4 bg-neutral-500 shrink-0"></span>
                     <span class="text-ink truncate">Stage chez Méhari Club Cassis</span>
                 </div>
             </div>
@@ -83,13 +81,13 @@
                         <div class="text-ink">Opérateur de montage</div>
                         <div>Juillet 2026, 4 semaines</div>
                         <div>Méhari Club Cassis, Cassis</div>
-                        <div class="flex items-center gap-1 pt-3"><span class="w-8 h-[3px] bg-mccblue"></span><span class="w-3 h-[3px] bg-mccyellow"></span></div>
+                        <div class="flex items-center gap-1 pt-3"><span class="w-8 h-[3px] bg-accent"></span><span class="w-3 h-[3px] bg-accent"></span></div>
                     </div>
                     <div class="lg:col-span-9">
                         <h1 class="font-serif font-semibold tracking-tight text-5xl md:text-7xl text-ink leading-none">Stage d'exécution</h1>
-                        <p class="mt-4 text-xs text-mccblue">Poste base mécanique, sur Méhari et 2CV, en binôme avec un mécanicien</p>
+                        <p class="mt-4 text-xs text-accent">Poste base mécanique, sur Méhari et 2CV, en binôme avec un mécanicien</p>
                         <div class="mt-8 grid grid-cols-1 md:grid-cols-5 gap-6 md:gap-10">
-                            <p class="md:col-span-3 text-neutral-400 font-light leading-relaxed">
+                            <p class="md:col-span-3 text-neutral-400 leading-relaxed">
                                 À Cassis, MCC Automotive refabrique et assemble des Méhari, des 2CV et des Burton avec les outillages d'origine confiés par Citroën. J'y ai tenu pendant un mois le poste de montage de la base : je récupérais un châssis nu à l'entrepôt et je le rendais roulant, prêt à recevoir sa bassine.
                             </p>
                             <ul class="md:col-span-2 text-xs text-neutral-500 border-l border-neutral-800 pl-5 space-y-2">
@@ -117,13 +115,13 @@
                 <!-- ===== NOMENCLATURE ===== -->
                 <section class="mcc-bloc">
                   <div class="mcc-side">
-                    <h2 class="mcc-label"><span class="mcc-tick"></span>Nomenclature du stage</h2>
+                    <h2 class="sr-only">Nomenclature du stage</h2>
                     <p class="mcc-side-title">Le mois<br>en chiffres</p>
                     <p class="mcc-side-text">Ce qui est sorti de mon poste en quatre semaines, en binôme avec Thomas, mécanicien chez MCC.</p>
                   </div>
                   <div class="mcc-nomen">
                     <div class="mcc-nomen-head">
-                      <span>Repère, quantité, désignation, observations</span><span>Folio 1/1</span>
+                      <span>Repère, quantité, désignation, observations</span>
                     </div>
                     <div class="mcc-nomen-grid">
                       <div class="mcc-nomen-cell">
@@ -158,7 +156,7 @@
                 <section class="mcc-bloc">
                   <div class="mcc-side">
                     <div>
-                      <h2 class="mcc-label"><span class="mcc-tick"></span>La ligne de montage</h2>
+                      <h2 class="sr-only">La ligne de montage</h2>
                       <p class="mcc-side-title">Un atelier<br>en flux</p>
                     </div>
                     <p class="mcc-side-text">Environ huit personnes, chacune sur un poste. Mon binôme et moi prenions le châssis préparé et le rendions roulant, avant de passer le relais pour la pose de la bassine.</p>
@@ -168,7 +166,7 @@
                       <defs>
                         <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F5C3A"/></marker>
                         <marker id="fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#85857F"/></marker>
-                        <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#24508F" stroke-opacity=".12" stroke-width="3"/></pattern>
+                        <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#1F5C3A" stroke-opacity=".12" stroke-width="3"/></pattern>
                       </defs>
                     </svg>
                     <!-- Version large (tablette / ordinateur) -->
@@ -176,7 +174,7 @@
 
 
                       <!-- Périmètre de mon poste -->
-                      <rect x="352" y="22" width="236" height="334" fill="url(#hatch)" stroke="#24508F" stroke-dasharray="5 4" rx="2"/>
+                      <rect x="352" y="22" width="236" height="334" fill="url(#hatch)" stroke="#1F5C3A" stroke-dasharray="5 4" rx="2"/>
                       <text x="360" y="40" class="t-mono t-blue">Mon périmètre</text>
 
                       <!-- Axe du flux -->
@@ -196,21 +194,21 @@
                       <text x="194" y="226" class="t-sans">Sablage, peinture</text>
 
                       <!-- 02 Base mécanique (mon poste) -->
-                      <rect x="370" y="150" width="200" height="100" fill="#FCFCFA" stroke="#24508F" stroke-width="2.5"/>
-                      <rect x="370" y="150" width="200" height="22" fill="#24508F"/>
+                      <rect x="370" y="150" width="200" height="100" fill="#FCFCFA" stroke="#1F5C3A" stroke-width="2.5"/>
+                      <rect x="370" y="150" width="200" height="22" fill="#1F5C3A"/>
                       <text x="380" y="166" class="t-mono t-paper">02, mon poste</text>
                       <text x="380" y="198" class="t-title">Base mécanique</text>
                       <text x="380" y="218" class="t-sans">Trains, suspensions, freins,</text>
                       <text x="380" y="236" class="t-sans">groupe motopropulseur</text>
 
                       <!-- Sous-ensembles : crémaillères (alimente la base) -->
-                      <rect x="390" y="60" width="160" height="50" fill="#FCFCFA" stroke="#24508F"/>
+                      <rect x="390" y="60" width="160" height="50" fill="#FCFCFA" stroke="#1F5C3A"/>
                       <text x="400" y="80" class="t-mono t-blue">Sous-ensembles</text>
                       <text x="400" y="100" class="t-sans">Crémaillères en série</text>
                       <line x1="470" y1="150" x2="470" y2="113" stroke="#1F5C3A" stroke-width="1.5" marker-end="url(#fl)"/>
 
                       <!-- Base électrique en parallèle -->
-                      <rect x="390" y="300" width="160" height="44" fill="#FCFCFA" stroke="#24508F"/>
+                      <rect x="390" y="300" width="160" height="44" fill="#FCFCFA" stroke="#1F5C3A"/>
                       <text x="400" y="318" class="t-mono t-blue">Variante</text>
                       <text x="400" y="336" class="t-sans">Base électrique (EDEN)</text>
 
@@ -256,19 +254,19 @@
                       <text x="32" y="154" class="t-sans">Sablage, peinture</text>
                       <line x1="120" y1="163" x2="120" y2="205" stroke="#1F5C3A" stroke-width="1.5" marker-end="url(#fl)"/>
 
-                      <rect x="10" y="185" width="340" height="245" fill="url(#hatch)" stroke="#24508F" stroke-dasharray="5 4" rx="2"/>
+                      <rect x="10" y="185" width="340" height="245" fill="url(#hatch)" stroke="#1F5C3A" stroke-dasharray="5 4" rx="2"/>
                       <text x="340" y="422" text-anchor="end" class="t-mono t-blue">Mon périmètre</text>
-                      <rect x="20" y="210" width="200" height="104" fill="#FCFCFA" stroke="#24508F" stroke-width="2.5"/>
-                      <rect x="20" y="210" width="200" height="22" fill="#24508F"/>
+                      <rect x="20" y="210" width="200" height="104" fill="#FCFCFA" stroke="#1F5C3A" stroke-width="2.5"/>
+                      <rect x="20" y="210" width="200" height="22" fill="#1F5C3A"/>
                       <text x="30" y="226" class="t-mono t-paper">02, mon poste</text>
                       <text x="30" y="256" class="t-title">Base mécanique</text>
                       <text x="30" y="276" class="t-sans">Trains, suspensions, freins,</text>
                       <text x="30" y="294" class="t-sans">groupe motopropulseur</text>
-                      <rect x="20" y="340" width="200" height="60" fill="#FCFCFA" stroke="#24508F"/>
+                      <rect x="20" y="340" width="200" height="60" fill="#FCFCFA" stroke="#1F5C3A"/>
                       <text x="30" y="362" class="t-mono t-blue">Sous-ensembles</text>
                       <text x="30" y="384" class="t-sans">Crémaillères en série</text>
                       <line x1="120" y1="316" x2="120" y2="337" stroke="#1F5C3A" stroke-width="1.5" marker-end="url(#fl)"/>
-                      <rect x="236" y="236" width="104" height="66" fill="#FCFCFA" stroke="#24508F"/>
+                      <rect x="236" y="236" width="104" height="66" fill="#FCFCFA" stroke="#1F5C3A"/>
                       <text x="246" y="256" class="t-mono t-blue">Variante</text>
                       <text x="246" y="276" class="t-sans">Base</text>
                       <text x="246" y="293" class="t-sans">électrique</text>
@@ -299,15 +297,14 @@
                 <!-- Mission 1 : la base -->
                 <div class="mt-20 md:mt-32 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
                     <div class="lg:col-span-5">
-                        <div class="text-xs text-mccblue">Mission 01</div>
                         <h2 class="mt-3 font-serif font-semibold tracking-tight text-4xl md:text-6xl text-ink leading-[0.95]">Du châssis nu<br>à la base roulante</h2>
-                        <p class="mt-6 text-neutral-400 font-light leading-relaxed">Tout ce qui sort de ce poste conditionne la suite de la ligne : une base mal alignée se retrouve sur la bassine et la carrosserie. L'ordre de montage est imposé par l'accès au châssis, on ne peut pas sauter d'étape.</p>
+                        <p class="mt-6 text-neutral-400 leading-relaxed">Tout ce qui sort de ce poste conditionne la suite de la ligne : une base mal alignée se retrouve sur la bassine et la carrosserie. L'ordre de montage est imposé par l'accès au châssis, on ne peut pas sauter d'étape.</p>
                         <ol class="mt-8 space-y-0 border-t border-neutral-800">
-                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="font-mono text-xs text-accent w-6 shrink-0">01</span><span class="text-sm text-neutral-400 font-light">Perçage et taraudage des points de fixation sur la plateforme</span></li>
-                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="font-mono text-xs text-accent w-6 shrink-0">02</span><span class="text-sm text-neutral-400 font-light">Traverses et quatre bras de suspension</span></li>
-                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="font-mono text-xs text-accent w-6 shrink-0">03</span><span class="text-sm text-neutral-400 font-light">Pots de suspension horizontaux, montés en traction, et amortisseurs</span></li>
-                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="font-mono text-xs text-accent w-6 shrink-0">04</span><span class="text-sm text-neutral-400 font-light">Freinage : tambours arrière et circuit hydraulique</span></li>
-                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="font-mono text-xs text-accent w-6 shrink-0">05</span><span class="text-sm text-neutral-400 font-light">Préparation du moteur (allumage calé au PMH, alternateur, démarreur, admission, échappement), accouplement à la boîte puis intégration</span></li>
+                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="tabular-nums text-xs text-accent w-6 shrink-0">01</span><span class="text-sm text-neutral-400">Perçage et taraudage des points de fixation sur la plateforme</span></li>
+                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="tabular-nums text-xs text-accent w-6 shrink-0">02</span><span class="text-sm text-neutral-400">Traverses et quatre bras de suspension</span></li>
+                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="tabular-nums text-xs text-accent w-6 shrink-0">03</span><span class="text-sm text-neutral-400">Pots de suspension horizontaux, montés en traction, et amortisseurs</span></li>
+                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="tabular-nums text-xs text-accent w-6 shrink-0">04</span><span class="text-sm text-neutral-400">Freinage : tambours arrière et circuit hydraulique</span></li>
+                            <li class="flex gap-4 py-3 border-b border-neutral-800"><span class="tabular-nums text-xs text-accent w-6 shrink-0">05</span><span class="text-sm text-neutral-400">Préparation du moteur (allumage calé au PMH, alternateur, démarreur, admission, échappement), accouplement à la boîte puis intégration</span></li>
                         </ol>
                     </div>
                     <figure class="lg:col-span-7">
@@ -329,28 +326,27 @@
                         <div class="grid grid-cols-2 gap-2 md:gap-3">
                             <div class="relative bg-white/60 rounded-sm p-3">
                                 <picture><source srcset="img/mcc/arceau-avant.avif" type="image/avif"><source srcset="img/mcc/arceau-avant.webp" type="image/webp"><img width="647" height="647" loading="lazy" decoding="async" src="img/mcc/arceau-avant.jpg" alt="Arceau avant de Méhari" class="mcc-cutout w-full"></picture>
-                                <span class="absolute bottom-3 left-3 text-xs text-mccblue">↔ Transversal</span>
+                                <span class="absolute bottom-3 left-3 text-xs text-accent">↔ Transversal</span>
                             </div>
                             <div class="relative bg-white/60 rounded-sm p-3">
                                 <picture><source srcset="img/mcc/arceau-arriere.avif" type="image/avif"><source srcset="img/mcc/arceau-arriere.webp" type="image/webp"><img width="632" height="632" loading="lazy" decoding="async" src="img/mcc/arceau-arriere.jpg" alt="Arceau arrière de Méhari" class="mcc-cutout w-full"></picture>
-                                <span class="absolute bottom-3 left-3 text-xs text-mccblue">↕ Longitudinal</span>
+                                <span class="absolute bottom-3 left-3 text-xs text-accent">↕ Longitudinal</span>
                             </div>
                         </div>
                         <figcaption class="mt-3 flex flex-wrap justify-between gap-2 text-xs text-neutral-500"><span>Arceaux avant et arrière, axes de réglage</span><span>Source : MCC</span></figcaption>
                     </figure>
                     <div class="lg:col-span-6 order-1 lg:order-2 lg:pt-6">
-                        <div class="text-xs text-mccblue">Mission 02</div>
                         <h2 class="mt-3 font-serif font-semibold tracking-tight text-4xl md:text-6xl text-ink leading-[0.95]">Régler<br>plutôt que forcer</h2>
                         <blockquote class="mt-8 font-serif font-semibold tracking-tight text-2xl md:text-3xl leading-snug text-ink">
                             Sur une Méhari, la précision ne vient pas que du plan : elle est pensée pour s'ajuster au montage.
                         </blockquote>
-                        <p class="mt-8 text-neutral-400 font-light leading-relaxed">Les arceaux et les tubulaires sont des pièces mécano-soudées, donc jamais tout à fait identiques d'un exemplaire à l'autre. Leurs trous oblongs absorbent ces écarts : on prépositionne toute l'armature à blanc, on aligne, puis on fige la géométrie. L'arceau avant se règle transversalement, l'arrière longitudinalement.</p>
+                        <p class="mt-8 text-neutral-400 leading-relaxed">Les arceaux et les tubulaires sont des pièces mécano-soudées, donc jamais tout à fait identiques d'un exemplaire à l'autre. Leurs trous oblongs absorbent ces écarts : on prépositionne toute l'armature à blanc, on aligne, puis on fige la géométrie. L'arceau avant se règle transversalement, l'arrière longitudinalement.</p>
                         <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 text-xs">
-                            <span class="border border-neutral-500/60 px-3 py-2 text-ink">Mise en position légère</span>
+                            <span class="border border-neutral-600 px-3 py-2 text-ink">Mise en position légère</span>
                             <span class="text-accent sm:rotate-0 rotate-90 w-fit">→</span>
-                            <span class="border border-neutral-500/60 px-3 py-2 text-ink">Ajustement progressif</span>
+                            <span class="border border-neutral-600 px-3 py-2 text-ink">Ajustement progressif</span>
                             <span class="text-accent sm:rotate-0 rotate-90 w-fit">→</span>
-                            <span class="border border-neutral-500/60 px-3 py-2 text-ink">Serrage définitif</span>
+                            <span class="border border-neutral-600 px-3 py-2 text-ink">Serrage définitif</span>
                         </div>
                     </div>
                 </div>
@@ -358,14 +354,13 @@
                 <!-- Mission 3 : les crémaillères -->
                 <div class="mt-20 md:mt-32 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
                     <div class="lg:col-span-5">
-                        <div class="text-xs text-mccblue">Mission 03</div>
                         <h2 class="mt-3 font-serif font-semibold tracking-tight text-4xl md:text-6xl text-ink leading-[0.95]">Trente crémaillères<br>en série</h2>
-                        <p class="mt-6 text-neutral-400 font-light leading-relaxed">Une fois par semaine environ, la base s'arrête pour produire des crémaillères de direction destinées au stock de pièces détachées. Pignon, crémaillère et bagues sont assemblés à la Loctite, qui polymérise à chaud en 15 à 20 minutes : on monte un lot pendant que le précédent sèche.</p>
+                        <p class="mt-6 text-neutral-400 leading-relaxed">Une fois par semaine environ, la base s'arrête pour produire des crémaillères de direction destinées au stock de pièces détachées. Pignon, crémaillère et bagues sont assemblés à la Loctite, qui polymérise à chaud en 15 à 20 minutes : on monte un lot pendant que le précédent sèche.</p>
                         <div class="mt-8 space-y-3 text-xs text-neutral-500">
                             <div class="flex items-center gap-3"><span class="w-12 shrink-0">Lot 1</span><span class="lot-bar" style="--n:5"></span><span class="text-ink">5</span></div>
                             <div class="flex items-center gap-3"><span class="w-12 shrink-0">Lot 2</span><span class="lot-bar" style="--n:10"></span><span class="text-ink">10</span></div>
                             <div class="flex items-center gap-3"><span class="w-12 shrink-0">Lot 3</span><span class="lot-bar" style="--n:15"></span><span class="text-ink">15</span></div>
-                            <p class="pt-2 font-sans text-sm font-light text-neutral-400">Plus le lot est grand, moins il reste de temps mort. Sur le dernier, la cadence était nettement plus soutenue qu'au départ, sans perte de qualité.</p>
+                            <p class="pt-2 font-sans text-sm text-neutral-400">Plus le lot est grand, moins il reste de temps mort. Sur le dernier, la cadence était nettement plus soutenue qu'au départ, sans perte de qualité.</p>
                         </div>
                     </div>
                     <figure class="lg:col-span-7">
@@ -376,23 +371,23 @@
 
                 <!-- Hors flux -->
                 <div class="mt-16 md:mt-24 lg:grid lg:grid-cols-12 lg:gap-12">
-                    <div class="lg:col-start-4 lg:col-span-9 border border-dashed border-mccblue/50 rounded-sm p-5 md:p-6 grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8">
-                        <div class="text-xs text-mccblue">Hors flux<br><span class="text-neutral-500">Intervention ponctuelle</span></div>
-                        <p class="md:col-span-3 text-sm text-neutral-400 font-light leading-relaxed">Le groupe motopropulseur d'une EDEN de l'entreprise est tombé en panne. Plutôt que de puiser dans le stock neuf, on a récupéré celui d'une R-FIT inutilisée : extraction des deux groupes, remontage dans l'EDEN, et l'ancien groupe mis sur palette pour expertise.</p>
+                    <div class="lg:col-start-4 lg:col-span-9 border border-dashed border-accent/50 rounded-sm p-5 md:p-6 grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8">
+                        <div class="text-xs text-accent">Hors flux<br><span class="text-neutral-500">Intervention ponctuelle</span></div>
+                        <p class="md:col-span-3 text-sm text-neutral-400 leading-relaxed">Le groupe motopropulseur d'une EDEN de l'entreprise est tombé en panne. Plutôt que de puiser dans le stock neuf, on a récupéré celui d'une R-FIT inutilisée : extraction des deux groupes, remontage dans l'EDEN, et l'ancien groupe mis sur palette pour expertise.</p>
                     </div>
                 </div>
 
                 <!-- Bilan -->
                 <div class="mt-16 md:mt-24 pt-10 border-t border-neutral-800 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
-                    <h2 class="lg:col-span-3 text-xs text-neutral-500 flex items-center gap-3 self-start"><span class="w-4 h-[2px] bg-mccyellow"></span>Ce que j'en retiens</h2>
-                    <div class="lg:col-span-5 text-neutral-400 font-light leading-relaxed">
+                    <h2 class="lg:col-span-3 text-xs text-neutral-500 flex items-center gap-3 self-start">Ce que j'en retiens</h2>
+                    <div class="lg:col-span-5 text-neutral-400 leading-relaxed">
                         <p>En CAO, les pièces sont parfaites et les assemblages tombent juste. En atelier, une partie de la précision se gagne sur la ligne, par le geste et le jugement du mécanicien. J'ai aussi compris qu'un savoir-faire se transmet d'abord en regardant faire, et que noter chaque soir ce qu'on a monté fait gagner beaucoup de temps ensuite.</p>
                     </div>
                     <div class="lg:col-span-4">
-                        <p class="text-xs text-sage">Perçage, taraudage, suspension, accouplement moteur et boîte, production en série, travail en flux</p>
+                        <p class="text-xs text-neutral-500">Perçage, taraudage, suspension, accouplement moteur et boîte, production en série, travail en flux</p>
                         <div class="mt-8 flex flex-col gap-3 text-xs">
                             <a href="pdf/Rapport_stage_MCC_PLAIS.pdf" target="_blank" rel="noopener" class="group flex items-center justify-between border border-ink px-4 py-3 text-ink hover:bg-ink hover:text-paper transition">Rapport de stage (PDF)<span class="sr-only"> (PDF, 700 Ko, nouvel onglet)</span></a>
-                            <a href="https://www.mehariclub.com/" target="_blank" rel="noopener" class="group flex items-center justify-between border border-neutral-500/60 px-4 py-3 text-neutral-400 hover:border-mccblue hover:text-mccblue transition">mehariclub.com<span class="sr-only"> (nouvel onglet)</span></a>
+                            <a href="https://www.mehariclub.com/" target="_blank" rel="noopener" class="group flex items-center justify-between border border-neutral-600 px-4 py-3 text-neutral-400 hover:border-accent hover:text-accent transition">mehariclub.com<span class="sr-only"> (nouvel onglet)</span></a>
                         </div>
                     </div>
                 </div>
@@ -425,7 +420,7 @@
             <div class="flex flex-row flex-wrap md:flex-col md:flex-nowrap items-start md:items-end gap-x-6 gap-y-4 text-base">
                 <a href="https://www.linkedin.com/in/axel-plais-408740374/" target="_blank" rel="noopener" class="hover:text-footaccent transition">LinkedIn<span class="sr-only"> (nouvel onglet)</span></a>
                 
-                <a href="pdf/CV_Axel_PLAIS.pdf?v=2026-11-25" target="_blank" rel="noopener" class="text-footaccent hover:text-sage transition">Télécharger mon CV<span class="sr-only"> (PDF, 104 Ko, nouvel onglet)</span></a>
+                <a href="pdf/CV_Axel_PLAIS.pdf?v=2026-11-25" target="_blank" rel="noopener" class="text-footaccent hover:text-neutral-500 transition">Télécharger mon CV<span class="sr-only"> (PDF, 104 Ko, nouvel onglet)</span></a>
                 <button type="button" class="cv-preview hidden md:inline hover:text-footaccent transition" data-pdf="pdf/CV_Axel_PLAIS.pdf?v=2026-11-25">Aperçu du CV</button>
                 <a href="#" class="haut-de-page inline-flex items-center gap-2 border border-paper/[.22] px-3 py-2 hover:text-footaccent transition" aria-label="Remonter en haut de la page">Haut de page</a>
             </div>

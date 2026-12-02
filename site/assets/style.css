@@ -4,8 +4,6 @@
 @font-face { font-family: 'Barlow'; font-style: normal; font-weight: 600; font-display: swap; src: url('fonts/barlow-latin-600-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Barlow Semi Condensed'; font-style: normal; font-weight: 500; font-display: swap; src: url('fonts/barlow-semi-condensed-latin-500-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Barlow Semi Condensed'; font-style: normal; font-weight: 600; font-display: swap; src: url('fonts/barlow-semi-condensed-latin-600-normal.woff2') format('woff2'); }
-@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/jetbrains-mono-latin-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('fonts/jetbrains-mono-latin-500-normal.woff2') format('woff2'); }
 
 /* ===== Couleurs de référence (une seule source pour le vert foncé) ===== */
 :root {
@@ -61,7 +59,7 @@ body {
 .lot-bar {
     display: block; height: 10px;
     width: calc(var(--n) * 12px);
-    background: repeating-linear-gradient(90deg, #E8B931 0 8px, transparent 8px 12px);
+    background: repeating-linear-gradient(90deg, var(--accent) 0 8px, transparent 8px 12px);
 }
 
 /* Lien « Découvrir » : la flèche avance au survol */
@@ -84,7 +82,7 @@ footer#contact a:focus-visible { outline-color: #7FBF98; }
     display: flex; align-items: center; gap: .75rem; margin: 0 0 1rem;
     font-size: 13px; font-weight: 400; color: #85857F;
 }
-.mcc-tick { width: 1rem; height: 2px; background: #E8B931; }
+.mcc-tick { width: 1rem; height: 2px; background: var(--accent); }
 
 /* Nomenclature : 4 repères identiques, alignés */
 .mcc-nomen { border: 1px solid rgba(138,129,116,.6); }
@@ -106,7 +104,7 @@ footer#contact a:focus-visible { outline-color: #7FBF98; }
     .mcc-nomen-cell:nth-child(2n) { border-right: 1px solid rgba(138,129,116,.3); }
     .mcc-nomen-cell:last-child { border-right: 0; }
 }
-.mcc-rep { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; color: var(--accent); }
+.mcc-rep { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--accent); }
 .mcc-qte { margin-top: .5rem; font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; font-size: 3.25rem; line-height: 1; color: var(--ink); }
 .mcc-desig { margin-top: .6rem; font-size: .9rem; font-weight: 500; line-height: 1.25; color: var(--ink); }
 .mcc-obs {
@@ -122,7 +120,7 @@ footer#contact a:focus-visible { outline-color: #7FBF98; }
 .mcc-flux .t-mono { font-family: Barlow, sans-serif; font-size: 12.5px; font-weight: 500; letter-spacing: 0; }
 .mcc-flux .t-sans { font-family: Barlow, sans-serif; font-size: 13px; font-weight: 300; fill: #3D3D39; }
 .mcc-flux .t-title { font-family: Barlow, sans-serif; font-size: 16px; font-weight: 500; fill: var(--ink); }
-.mcc-flux .t-blue { fill: #24508F; }
+.mcc-flux .t-blue { fill: var(--accent); }
 .mcc-flux .t-grey { fill: #85857F; }
 .mcc-flux .t-accent { fill: var(--accent); }
 .mcc-flux .t-ink { fill: var(--ink); }
@@ -222,7 +220,7 @@ html { scroll-padding-top: 5.5rem; }
 .lb-dialog { padding: 0; border: 0; background: transparent; max-width: min(92vw, 1200px); max-height: 92vh; overflow: visible; }
 .lb-dialog::backdrop { background: rgba(23, 21, 18, .86); }
 .lb-dialog img { display: block; max-width: 100%; max-height: 80vh; margin: 0 auto; background: var(--paper); }
-.lb-dialog figcaption { margin-top: .75rem; color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 12px; text-align: center; }
+.lb-dialog figcaption { margin-top: .75rem; color: var(--paper); font-size: 14px; text-align: center; }
 .lb-close { position: absolute; top: -2.5rem; right: 0; color: var(--paper); font-size: 14px; background: none; border: 1px solid rgba(243, 238, 230, .5); padding: .3rem .7rem; cursor: pointer; }
 .lb-zoomable { cursor: zoom-in; }
 .cv-dialog { width: min(92vw, 900px); height: 88vh; max-width: none; max-height: none; }
