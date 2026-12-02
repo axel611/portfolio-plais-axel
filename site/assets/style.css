@@ -4,13 +4,11 @@
 @font-face { font-family: 'Barlow'; font-style: normal; font-weight: 600; font-display: swap; src: url('fonts/barlow-latin-600-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Barlow Semi Condensed'; font-style: normal; font-weight: 500; font-display: swap; src: url('fonts/barlow-semi-condensed-latin-500-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Barlow Semi Condensed'; font-style: normal; font-weight: 600; font-display: swap; src: url('fonts/barlow-semi-condensed-latin-600-normal.woff2') format('woff2'); }
-@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/jetbrains-mono-latin-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('fonts/jetbrains-mono-latin-500-normal.woff2') format('woff2'); }
 
 /* ===== Couleurs de référence (une seule source pour le vert foncé) ===== */
 :root {
     --accent: #1F5C3A;
-    --paper: #FCFCFA;
+    --paper: #F2F1EC;
     --ink: #1E1E1C;
     color-scheme: light;
 }
@@ -61,12 +59,12 @@ body {
 .lot-bar {
     display: block; height: 10px;
     width: calc(var(--n) * 12px);
-    background: repeating-linear-gradient(90deg, #E8B931 0 8px, transparent 8px 12px);
+    background: repeating-linear-gradient(90deg, var(--accent) 0 8px, transparent 8px 12px);
 }
 
 /* Lien « Découvrir » : la flèche avance au survol */
 .go-arrow { display: inline-block; transition: transform .3s ease; }
-a:hover .go-arrow, .group:hover .go-arrow { transform: translateX(4px); }
+
 
 a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
@@ -84,7 +82,7 @@ footer#contact a:focus-visible { outline-color: #7FBF98; }
     display: flex; align-items: center; gap: .75rem; margin: 0 0 1rem;
     font-size: 13px; font-weight: 400; color: #85857F;
 }
-.mcc-tick { width: 1rem; height: 2px; background: #E8B931; }
+.mcc-tick { width: 1rem; height: 2px; background: var(--accent); }
 
 /* Nomenclature : 4 repères identiques, alignés */
 .mcc-nomen { border: 1px solid rgba(138,129,116,.6); }
@@ -106,7 +104,7 @@ footer#contact a:focus-visible { outline-color: #7FBF98; }
     .mcc-nomen-cell:nth-child(2n) { border-right: 1px solid rgba(138,129,116,.3); }
     .mcc-nomen-cell:last-child { border-right: 0; }
 }
-.mcc-rep { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; color: var(--accent); }
+.mcc-rep { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--accent); }
 .mcc-qte { margin-top: .5rem; font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; font-size: 3.25rem; line-height: 1; color: var(--ink); }
 .mcc-desig { margin-top: .6rem; font-size: .9rem; font-weight: 500; line-height: 1.25; color: var(--ink); }
 .mcc-obs {
@@ -122,7 +120,7 @@ footer#contact a:focus-visible { outline-color: #7FBF98; }
 .mcc-flux .t-mono { font-family: Barlow, sans-serif; font-size: 12.5px; font-weight: 500; letter-spacing: 0; }
 .mcc-flux .t-sans { font-family: Barlow, sans-serif; font-size: 13px; font-weight: 300; fill: #3D3D39; }
 .mcc-flux .t-title { font-family: Barlow, sans-serif; font-size: 16px; font-weight: 500; fill: var(--ink); }
-.mcc-flux .t-blue { fill: #24508F; }
+.mcc-flux .t-blue { fill: var(--accent); }
 .mcc-flux .t-grey { fill: #85857F; }
 .mcc-flux .t-accent { fill: var(--accent); }
 .mcc-flux .t-ink { fill: var(--ink); }
@@ -141,7 +139,7 @@ footer#contact a:focus-visible { outline-color: #7FBF98; }
 
 /* ===== Passe de finition Hallmark (nov. 2026) ===== */
 /* Boutons : états appuyé et désactivé */
-a[class*="border-ink"]:active { transform: translateY(1px); }
+
 /* Respect du réglage « réduire les animations » */
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
@@ -208,7 +206,7 @@ html { scroll-padding-top: 5.5rem; }
 /* Boutons, cartes, visuels */
 .btn-arrow { display: inline-block; transition: transform .3s cubic-bezier(.16, 1, .3, 1); }
 .photo-frame img, .photo-zoom img { transition: transform 1.2s cubic-bezier(.16, 1, .3, 1), filter .5s ease; }
-.photo-frame:hover img, .photo-zoom:hover img, a:hover .photo-zoom img { transform: scale(1.04); }
+
 
 /* Frise : la ligne se remplit en vert au fil du défilement */
 .frise-fill { position: absolute; left: -1px; top: 0; width: 2px; height: 100%; background: var(--accent); transform: scaleY(0); transform-origin: 50% 0; pointer-events: none; z-index: 1; }
@@ -222,7 +220,7 @@ html { scroll-padding-top: 5.5rem; }
 .lb-dialog { padding: 0; border: 0; background: transparent; max-width: min(92vw, 1200px); max-height: 92vh; overflow: visible; }
 .lb-dialog::backdrop { background: rgba(23, 21, 18, .86); }
 .lb-dialog img { display: block; max-width: 100%; max-height: 80vh; margin: 0 auto; background: var(--paper); }
-.lb-dialog figcaption { margin-top: .75rem; color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 12px; text-align: center; }
+.lb-dialog figcaption { margin-top: .75rem; color: var(--paper); font-size: 14px; text-align: center; }
 .lb-close { position: absolute; top: -2.5rem; right: 0; color: var(--paper); font-size: 14px; background: none; border: 1px solid rgba(243, 238, 230, .5); padding: .3rem .7rem; cursor: pointer; }
 .lb-zoomable { cursor: zoom-in; }
 .cv-dialog { width: min(92vw, 900px); height: 88vh; max-width: none; max-height: none; }
@@ -242,18 +240,21 @@ html { scroll-padding-top: 5.5rem; }
 /* 1. Menu en pilule flottante */
 .header-id, .header-cv { transition: opacity .35s ease, transform .35s ease; }
 #site-header.is-scrolled .header-id { opacity: 0; transform: translateY(-8px); pointer-events: none; }
-.nav-pill { position: absolute; left: 50%; transform: translateX(-50%); gap: 2px; padding: 6px; border: 1px solid rgba(43,39,34,.14); border-radius: 999px; background: var(--paper); transition: padding .35s ease, box-shadow .35s ease, background-color .35s ease; }
+.nav-pill { position: absolute; left: 50%; transform: translateX(-50%); gap: 2px; padding: 6px; border: 1px solid rgba(43,39,34,.14); border-radius: 2px; background: var(--paper); transition: padding .35s ease, box-shadow .35s ease, background-color .35s ease; }
 #site-header.is-scrolled .nav-pill { padding: 4px; }
 #site-header.is-scrolled .header-cv { background: var(--paper); }
-.nav-pill .nav-link { position: relative; z-index: 1; padding: .5rem 1.1rem; border-radius: 999px; transition: color .3s ease; }
+.nav-pill .nav-link { position: relative; z-index: 1; padding: .5rem 1.1rem; border-radius: 2px; transition: color .3s ease; }
 .nav-pill .nav-link:hover, .nav-pill .nav-link.is-hot { color: var(--accent); }
 .nav-pill .nav-link.is-active { color: var(--paper); transition: color .25s ease .2s; }
 /* Pastille verte : reste sur la section active, glisse lentement vers le lien cliqué */
-.nav-indicator { position: absolute; z-index: 0; top: 6px; bottom: 6px; left: 0; width: 0; border-radius: 999px; background: var(--accent); opacity: 0; transition: opacity .3s ease, top .35s ease, bottom .35s ease; }
+.nav-indicator { position: absolute; z-index: 0; top: 6px; bottom: 6px; left: 0; width: 0; border-radius: 2px; background: var(--accent); opacity: 0; transition: opacity .3s ease, top .35s ease, bottom .35s ease; }
 /* Contour de « présélection » autour du lien survolé */
-.nav-hover { position: absolute; z-index: 0; top: 6px; bottom: 6px; left: 0; width: 0; border-radius: 999px; border: 1px solid rgba(31,92,58,.55); background: rgba(31,92,58,.07); opacity: 0; transform: scale(.82); pointer-events: none; transition: opacity .25s ease, transform .35s cubic-bezier(.34,1.56,.64,1), top .35s ease, bottom .35s ease; }
-.nav-hover.is-on { opacity: 1; transform: scale(1); }
+.nav-hover { position: absolute; z-index: 0; top: 6px; bottom: 6px; left: 0; width: 0; border-radius: 2px; border: 1px solid rgba(31,92,58,.55); background: rgba(31,92,58,.07); opacity: 0; pointer-events: none; transition: opacity .25s ease, top .35s ease, bottom .35s ease; }
+.nav-hover.is-on { opacity: 1; }
 #site-header.is-scrolled :is(.nav-hover, .nav-indicator) { top: 4px; bottom: 4px; }
 
 
 
+
+/* Visuels techniques sur fond blanc : fondus dans la page (02/12/2026) */
+.blend img { mix-blend-mode: multiply; }
