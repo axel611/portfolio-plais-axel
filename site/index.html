@@ -24,7 +24,7 @@
     <link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23b">
-    <link rel="stylesheet" href="assets/style.css?v=2026-12-23">
+    <link rel="stylesheet" href="assets/style.css?v=2026-12-23c">
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Person","name":"Axel Plais","jobTitle":"Élève-ingénieur, filière automobile","alumniOf":{"@type":"CollegeOrUniversity","name":"ESTACA"},"email":"mailto:axel.plais@estaca.eu","url":"https://SITE-A-REMPLACER.netlify.app/","image":"https://SITE-A-REMPLACER.netlify.app/img/perso/photo_axel.jpg","sameAs":["https://www.linkedin.com/in/axel-plais-408740374/"]}
     </script>
@@ -92,7 +92,7 @@
         </section>
 
 
-        <!-- 01 PROFIL : la phrase, les ambitions, puis ce que j'apporte (à compléter librement) -->
+        <!-- 01 PROFIL : la phrase, les ambitions, puis ce que je sais faire -->
         <section id="about" class="py-16 md:py-24 px-5 md:px-12 bg-neutral-900/30 border-y border-neutral-800">
             <div class="page-wrap">
 
@@ -104,52 +104,60 @@
                     </div>
                 </div>
 
-                <h3 class="mt-16 md:mt-24 mb-8 font-serif font-semibold tracking-tight text-3xl md:text-4xl text-ink">Ce que j’apporte</h3>
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10">
-                    <div class="border-t border-ink pt-4">
-                        <h4 class="text-xs font-medium text-accent mb-3">Compétences techniques</h4>
-                        <ul class="space-y-2 text-sm text-neutral-400 leading-snug">
-                            <li>Étude et dimensionnement d’un système d’injection hydrogène</li>
-                            <li>Préparation d’un moteur en vue d’un rétrofit</li>
-                            <li>Montage de sous-ensembles mécaniques selon une gamme</li>
-                            <li>Conception assistée par ordinateur</li>
-                        </ul>
+                <h3 id="competences" class="mt-16 md:mt-24 mb-8 font-serif font-semibold tracking-tight text-3xl md:text-4xl text-ink">Ce que je sais faire</h3>
+                <dl class="reperes">
+                    <div><dt>Technique</dt><dd>CAO, motorisation, dimensionnement, montage mécanique, gestion de projet</dd></div>
+                    <div><dt>Logiciels</dt><dd>3DExperience et CATIA, Solidworks, Matlab et Simulink, Lotus Engineering, Pack Office</dd></div>
+                    <div><dt>Langues</dt><dd>Français (langue maternelle), anglais B2, espagnol&nbsp;A2</dd></div>
+                </dl>
+
+                <h3 class="mt-16 md:mt-24 mb-8 font-serif font-semibold tracking-tight text-3xl md:text-4xl text-ink">Ma façon de travailler</h3>
+                <!-- Chaque ligne ouvre un exemple (assets/competences.js). Sans JS, tout est déplié. -->
+                <div class="savoir">
+                    <h4 class="savoir-titre"><button type="button" aria-expanded="true" aria-controls="savoir-equipe">Travailler en équipe</button></h4>
+                    <div class="savoir-preuve" id="savoir-equipe">
+                        <p>HYCE, c’est une trentaine d’étudiants. J’y coordonne le pôle sponsoring depuis août 2026&nbsp;: je répartis les missions, je suis l’avancement et je fais le lien avec les chefs de projet.</p>
+                        <a href="hyce.html#exp-sponso">Le pôle sponsoring</a>
+                        <figure>
+                            <picture><source srcset="img/hyce/equipe-1100.avif 1100w, img/hyce/equipe.avif 2200w" sizes="(min-width: 1024px) 45vw, 90vw" type="image/avif"><source srcset="img/hyce/equipe-1100.webp 1100w, img/hyce/equipe.webp 2200w" sizes="(min-width: 1024px) 45vw, 90vw" type="image/webp"><img width="2200" height="1323" loading="lazy" decoding="async" src="img/hyce/equipe.jpg" alt="L’équipe HYCE en T-shirt du projet"></picture>
+                            <figcaption>L’équipe HYCE. Photo&nbsp;: projet HYCE</figcaption>
+                        </figure>
                     </div>
-                    <div class="border-t border-ink pt-4">
-                        <h4 class="text-xs font-medium text-accent mb-3">Qualités</h4>
-                        <ul class="space-y-2 text-sm text-neutral-400 leading-snug">
-                            <li>Travail en équipe, communication, répartition des tâches</li>
-                            <li>Rigueur</li>
-                            <li>Créativité</li>
-                            <li>Adaptabilité</li>
-                        </ul>
+                    <h4 class="savoir-titre"><button type="button" aria-expanded="false" aria-controls="savoir-communication">Communiquer et convaincre</button></h4>
+                    <div class="savoir-preuve" id="savoir-communication">
+                        <p>Pour trouver des partenaires, il faut expliquer un projet technique à des gens qui ne le connaissent pas. Je prépare les supports, je contacte les entreprises et je négocie avec elles.</p>
+                        <a href="hyce.html">Le projet HYCE</a>
+                        <figure>
+                            <picture><source srcset="img/hyce/prix-sia-800.avif 800w, img/hyce/prix-sia.avif 1282w" sizes="(min-width: 1024px) 40vw, 90vw" type="image/avif"><source srcset="img/hyce/prix-sia-800.webp 800w, img/hyce/prix-sia.webp 1282w" sizes="(min-width: 1024px) 40vw, 90vw" type="image/webp"><img width="1282" height="701" loading="lazy" decoding="async" src="img/hyce/prix-sia.jpg" alt="Remise des prix du congrès SIA Powertrain, à Lille"></picture>
+                            <figcaption>Remise des prix du congrès SIA Powertrain, Lille, juin 2026. Photo&nbsp;: ESTACA</figcaption>
+                        </figure>
                     </div>
-                    <div class="border-t border-ink pt-4">
-                        <h4 class="text-xs font-medium text-accent mb-3">Logiciels</h4>
-                        <ul class="space-y-2 text-sm text-neutral-400 leading-snug">
-                            <li>Solidworks</li>
-                            <li>Matlab, Simulink</li>
-                            <li>Lotus Engineering</li>
-                            <li>3DExperience, Pack Office</li>
-                        </ul>
+                    <h4 class="savoir-titre"><button type="button" aria-expanded="false" aria-controls="savoir-rigueur">Être rigoureux</button></h4>
+                    <div class="savoir-preuve" id="savoir-rigueur">
+                        <p>La rigueur, je l’ai apprise en classe préparatoire, et elle m’a servi en stage. À Cassis, je suivais une gamme de montage où l’on ne peut pas sauter d’étape. Une base mal alignée se retrouve ensuite sur la carrosserie.</p>
+                        <a href="stage-mcc.html">Le stage chez Méhari Club Cassis</a>
+                        <figure>
+                            <picture><source srcset="img/mcc/base.avif" type="image/avif"><source srcset="img/mcc/base.webp" type="image/webp"><img width="739" height="415" loading="lazy" decoding="async" src="img/mcc/base.jpg" alt="Base de Méhari sur ses roues, avec moteur, trains et direction" class="mcc-photo"></picture>
+                            <figcaption>Base roulante de Méhari</figcaption>
+                        </figure>
                     </div>
-                    <div class="border-t border-ink pt-4">
-                        <h4 class="text-xs font-medium text-accent mb-3">Langues</h4>
-                        <ul class="space-y-2 text-sm text-neutral-400 leading-snug">
-                            <li>Français, langue maternelle</li>
-                            <li>Anglais, B2</li>
-                            <li>Espagnol, A2</li>
-                        </ul>
-                    </div>
-                    <div class="border-t border-ink pt-4 sm:col-span-2">
-                        <h4 class="text-xs font-medium text-accent mb-3">Centres d’intérêt</h4>
-                        <ul class="space-y-2 text-sm text-neutral-400 leading-snug">
-                            <li>Badminton en club depuis 8 ans</li>
-                            <li>Sport mécanique : suivi des compétitions, présence sur circuit</li>
-                            <li>Sciences, innovation, actualité</li>
-                        </ul>
+                    <h4 class="savoir-titre"><button type="button" aria-expanded="false" aria-controls="savoir-adaptation">M’adapter</button></h4>
+                    <div class="savoir-preuve" id="savoir-adaptation">
+                        <p>À HYCE, je travaille à la fois sur le moteur et sur le sponsoring. En stage, je suis passé des bases thermiques à une base électrique.</p>
+                        <a href="hyce.html#exp-moteur">Le pôle moteur</a>
+                        <figure>
+                            <picture><source srcset="img/hyce/moteur-700.avif 700w, img/hyce/moteur.avif 1021w" sizes="(min-width: 1024px) 45vw, 90vw" type="image/avif"><source srcset="img/hyce/moteur-700.webp 700w, img/hyce/moteur.webp 1021w" sizes="(min-width: 1024px) 45vw, 90vw" type="image/webp"><img width="1021" height="1600" loading="lazy" decoding="async" src="img/hyce/moteur.jpg" alt="Moteur suspendu à une grue d’atelier"></picture>
+                            <figcaption>Le moteur suspendu à la grue d’atelier</figcaption>
+                        </figure>
                     </div>
                 </div>
+
+                <h3 class="mt-16 md:mt-24 mb-8 font-serif font-semibold tracking-tight text-3xl md:text-4xl text-ink">En dehors des cours</h3>
+                <dl class="reperes">
+                    <div><dt>Environnement</dt><dd>Climat, énergie, biodiversité&nbsp;: je m’intéresse à l’écologie au sens large</dd></div>
+                    <div><dt>Sport</dt><dd>Badminton en club depuis 8 ans</dd></div>
+                    <div><dt>Curiosité</dt><dd>Sciences, innovation, actualité</dd></div>
+                </dl>
             </div>
         </section>
 
@@ -325,5 +333,6 @@
 
     <script src="assets/menu.js" defer></script>
     <script src="assets/animations.js" defer></script>
+    <script src="assets/competences.js" defer></script>
 </body>
 </html>
