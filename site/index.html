@@ -23,8 +23,8 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/tailwind.css">
-    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23">
+    <link rel="stylesheet" href="assets/style.css?v=2026-12-23">
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Person","name":"Axel Plais","jobTitle":"Élève-ingénieur, filière automobile","alumniOf":{"@type":"CollegeOrUniversity","name":"ESTACA"},"email":"mailto:axel.plais@estaca.eu","url":"https://SITE-A-REMPLACER.netlify.app/","image":"https://SITE-A-REMPLACER.netlify.app/img/perso/photo_axel.jpg","sameAs":["https://www.linkedin.com/in/axel-plais-408740374/"]}
     </script>
@@ -104,6 +104,11 @@
                     </div>
                 </div>
 
+                <figure class="mt-12 md:mt-16">
+                    <picture><source srcset="img/hyce/travail-1000.avif 1000w, img/hyce/travail.avif 2000w" sizes="(min-width: 1700px) 1600px, 95vw" type="image/avif"><source srcset="img/hyce/travail-1000.webp 1000w, img/hyce/travail.webp 2000w" sizes="(min-width: 1700px) 1600px, 95vw" type="image/webp"><img width="2000" height="1335" loading="lazy" decoding="async" src="img/hyce/travail.jpg" alt="Cinq étudiants de HYCE en T-shirt du projet, réunis autour de deux ordinateurs" class="w-full aspect-[4/3] md:aspect-[21/9] object-cover object-[50%_60%]"></picture>
+                    <figcaption class="mt-3 text-xs text-neutral-500">Séance de travail HYCE à l’ESTACA. Photo&nbsp;: projet HYCE</figcaption>
+                </figure>
+
                 <h3 class="mt-16 md:mt-24 mb-8 font-serif font-semibold tracking-tight text-3xl md:text-4xl text-ink">Ce que j’apporte</h3>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10">
                     <div class="border-t border-ink pt-4">
@@ -173,7 +178,8 @@
                     <!-- ESTACA -->
                     <li class="etape">
                         <div class="etape-quand"><span class="tabular-nums text-sm text-ink">2025 à 2029</span><span class="text-xs text-neutral-500">Laval</span></div>
-                        <div class="etape-corps">
+                        <div class="etape-corps grid grid-cols-1 lg:grid-cols-12 gap-8">
+                            <div class="lg:col-span-7">
                             <h3 class="text-xl md:text-2xl font-medium text-ink">ESTACA, cycle ingénieur</h3>
                             <p class="mt-1 text-xs text-neutral-500">École d’ingénieurs spécialisée dans les transports, filière automobile</p>
                             <p class="mt-4 text-neutral-400 leading-relaxed max-w-2xl">L’école prolonge cette formation scientifique et m’ouvre trois portes, détaillées plus bas :</p>
@@ -182,6 +188,11 @@
                                 <li><span class="text-neutral-500">Décrocher des stages :</span> <a href="#exp-stage" class="font-medium text-accent underline underline-offset-4 decoration-1 hover:text-ink">Méhari Club Cassis</a></li>
                                 <li><span class="text-neutral-500">Mener des projets :</span> <a href="#exp-ecole" class="font-medium text-accent underline underline-offset-4 decoration-1 hover:text-ink">Projets d’école</a></li>
                             </ul>
+                            </div>
+                            <figure class="lg:col-span-5">
+                                <picture><source srcset="img/estaca/campus.avif" type="image/avif"><source srcset="img/estaca/campus.webp" type="image/webp"><img width="1032" height="580" loading="lazy" decoding="async" src="img/estaca/campus.jpg" alt="Le campus de l’ESTACA à Laval" class="w-full aspect-[4/3] object-cover"></picture>
+                                <figcaption class="mt-3 text-xs text-neutral-500">Le campus de l’ESTACA à Laval</figcaption>
+                            </figure>
                         </div>
                     </li>
 
@@ -192,12 +203,15 @@
                             <div class="lg:col-span-7">
                                 <h3 class="font-serif font-semibold tracking-tight text-4xl md:text-5xl leading-none text-ink">Projet HYCE</h3>
                                 <p class="mt-5 text-neutral-400 leading-relaxed">HYCE réunit une trentaine d’étudiants de l’ESTACA qui rétrofitent une voiture de course vers un moteur thermique à hydrogène, pour démocratiser cette technologie par le sport automobile.</p>
-                                <p class="mt-5 text-sm font-medium text-ink">Prix Coup de Cœur du Jury, finale SIA Powertrain.</p>
+                                <p class="mt-5 text-sm font-medium text-ink">Coup de Cœur du Jury au Grand Challenge des Écoles d’Ingénieurs, 2<sup>e</sup> prix du Student Poster Challenge au congrès SIA Powertrain.</p>
                                 <div class="mt-6">
                                     <a href="hyce.html" class="inline-flex items-center border border-ink px-4 py-3 text-xs text-ink hover:bg-ink hover:text-paper transition">Découvrir HYCE</a>
                                 </div>
                             </div>
-                            <!-- Emplacement photo (Photo de la voiture HYCE à venir) : remettre une colonne lg:col-span-5 avec la photo quand elle existe -->
+                            <a href="hyce.html" class="group lg:col-span-5 block" aria-label="Découvrir HYCE">
+                                <div class="photo-zoom overflow-hidden"><picture><source srcset="img/hyce/equipe-1100.avif 1100w, img/hyce/equipe.avif 2200w" sizes="(min-width: 1024px) 35vw, 90vw" type="image/avif"><source srcset="img/hyce/equipe-1100.webp 1100w, img/hyce/equipe.webp 2200w" sizes="(min-width: 1024px) 35vw, 90vw" type="image/webp"><img width="2200" height="1323" loading="lazy" decoding="async" src="img/hyce/equipe.jpg" alt="L’équipe HYCE en T-shirt du projet" class="w-full aspect-[4/3] object-cover"></picture></div>
+                                <p class="mt-3 text-xs text-neutral-500">L’équipe HYCE. Photo&nbsp;: projet HYCE</p>
+                            </a>
                         </div>
                     </li>
 
@@ -215,14 +229,18 @@
                             </ul>
                             <a href="hyce.html#exp-moteur" class="mt-5 inline-block text-xs text-accent underline underline-offset-4 hover:text-ink transition">Le pôle moteur en détail</a>
                             </div>
-                            <!-- Emplacement photo (Photo à la SIA à venir) : remettre une colonne lg:col-span-5 avec la photo quand elle existe -->
+                            <figure class="lg:col-span-5">
+                                <picture><source srcset="img/hyce/salon-posters-800.avif 800w, img/hyce/salon-posters.avif 1600w" sizes="(min-width: 1024px) 35vw, 90vw" type="image/avif"><source srcset="img/hyce/salon-posters-800.webp 800w, img/hyce/salon-posters.webp 1600w" sizes="(min-width: 1024px) 35vw, 90vw" type="image/webp"><img width="1600" height="900" loading="lazy" decoding="async" src="img/hyce/salon-posters.jpg" alt="Deux étudiants présentent le poster HYCE au public du congrès SIA Powertrain" class="w-full aspect-[4/3] object-cover"></picture>
+                                <figcaption class="mt-3 text-xs text-neutral-500">Présentation du poster HYCE, SIA Powertrain, Lille, juin 2026. Photo&nbsp;: projet HYCE</figcaption>
+                            </figure>
                         </div>
                     </li>
 
                     <!-- HYCE sponsoring -->
                     <li class="etape">
                         <div class="etape-quand"><span class="tabular-nums text-sm text-ink">Oct. 2025</span><span class="text-xs text-neutral-500">à aujourd’hui</span></div>
-                        <div class="etape-corps">
+                        <div class="etape-corps grid grid-cols-1 lg:grid-cols-12 gap-8">
+                            <div class="lg:col-span-7">
                             <h3 class="text-xl md:text-2xl font-medium text-ink">Projet HYCE, pôle sponsoring</h3>
                             <p class="mt-1 text-xs text-neutral-500">Membre d’octobre 2025 à juillet 2026, responsable du pôle depuis août 2026</p>
                             <ul class="taches mt-4 space-y-2 text-sm text-neutral-400">
@@ -232,6 +250,11 @@
                                 <li>Inscription aux concours étudiants</li>
                             </ul>
                             <a href="hyce.html#exp-sponso" class="mt-5 inline-block text-xs text-accent underline underline-offset-4 hover:text-ink transition">Le pôle sponsoring en détail</a>
+                            </div>
+                            <figure class="lg:col-span-5">
+                                <picture><source srcset="img/hyce/amphi-800.avif 800w, img/hyce/amphi.avif 1500w" sizes="(min-width: 1024px) 35vw, 90vw" type="image/avif"><source srcset="img/hyce/amphi-800.webp 800w, img/hyce/amphi.webp 1500w" sizes="(min-width: 1024px) 35vw, 90vw" type="image/webp"><img width="1500" height="1002" loading="lazy" decoding="async" src="img/hyce/amphi.jpg" alt="Un membre de HYCE présente le projet devant un amphithéâtre" class="w-full aspect-[4/3] object-cover"></picture>
+                                <figcaption class="mt-3 text-xs text-neutral-500">Présentation du projet en amphi. Photo&nbsp;: projet HYCE</figcaption>
+                            </figure>
                         </div>
                     </li>
 
@@ -259,11 +282,17 @@
                     <!-- Projets d'école -->
                     <li class="etape" id="exp-ecole">
                         <div class="etape-quand"><span class="tabular-nums text-sm text-ink">Projets</span><span class="text-xs text-neutral-500">À l’ESTACA</span></div>
-                        <div class="etape-corps">
+                        <div class="etape-corps grid grid-cols-1 lg:grid-cols-12 gap-8">
+                            <div class="lg:col-span-7">
                             <h3 class="text-xl md:text-2xl font-medium text-ink">Projets d’école</h3>
                             <ul class="mt-4 border-t border-neutral-800">
                                 <li><a href="projet-quart-avant.html" class="group flex items-baseline justify-between gap-4 py-4 border-b border-neutral-800 hover:text-accent transition"><span class="font-medium text-ink group-hover:text-accent transition-colors">Boîtier de roue avant</span><span class="text-xs text-neutral-500">CAO, 3DExperience</span></a></li>
                             </ul>
+                            </div>
+                            <a href="projet-quart-avant.html" class="group lg:col-span-5 block" aria-label="Découvrir le boîtier de roue avant">
+                                <div class="photo-zoom overflow-hidden"><picture><source srcset="img/bra/maquette.avif" type="image/avif"><source srcset="img/bra/maquette.webp" type="image/webp"><img width="1270" height="744" loading="lazy" decoding="async" src="img/bra/maquette.jpg" alt="Maquette 3D du boîtier de roue avant" class="w-full aspect-[4/3] object-cover"></picture></div>
+                                <p class="mt-3 text-xs text-neutral-500">Maquette 3D du boîtier de roue avant</p>
+                            </a>
                         </div>
                     </li>
                 </ol>
@@ -294,7 +323,7 @@
             <div class="p-3 border-r border-b md:border-b-0 border-paper/[.22]"><div class="text-footmuted mb-1">Titre</div><div class="text-paper">Portfolio</div></div>
             <div class="p-3 border-b md:border-b-0 md:border-r border-paper/[.22]"><div class="text-footmuted mb-1">Auteur</div><div class="text-paper">A. PLAIS</div></div>
             <div class="p-3 border-r border-b md:border-b-0 border-paper/[.22]"><div class="text-footmuted mb-1">Échelle</div><div class="text-paper">1:1</div></div>
-            <div class="p-3 border-b md:border-b-0 md:border-r border-paper/[.22]"><div class="text-footmuted mb-1">Rév.</div><div class="text-paper">2026.11</div></div>
+            <div class="p-3 border-b md:border-b-0 md:border-r border-paper/[.22]"><div class="text-footmuted mb-1">Rév.</div><div class="text-paper">2026.12</div></div>
             <div class="p-3 col-span-2 md:col-span-1"><div class="text-footmuted mb-1">Droits</div><div class="text-paper">© 2026 Axel Plais</div></div>
         </div>
     </footer>

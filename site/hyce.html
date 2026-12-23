@@ -6,7 +6,7 @@
     <title>Projet HYCE, Axel Plais</title>
     <meta name="description" content="Le projet HYCE de l’ESTACA, une voiture de course convertie au moteur thermique à hydrogène, et le rôle d’Axel Plais aux pôles moteur et sponsoring.">
     <link rel="canonical" href="https://SITE-A-REMPLACER.netlify.app/hyce.html">
-    <meta name="theme-color" content="#F2F1EC">
+    <meta name="theme-color" content="#000000">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Axel Plais, portfolio">
     <meta property="og:locale" content="fr_FR">
@@ -21,13 +21,14 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/tailwind.css">
-    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preload" href="assets/fonts/poppins-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23">
+    <link rel="stylesheet" href="assets/style.css?v=2026-12-23">
+    <link rel="stylesheet" href="assets/hyce.css?v=2026-12-23">
     <script>document.documentElement.classList.add('js-enabled')</script>
 </head>
-<body class="selection:bg-accent selection:text-paper">
+<body class="hyce">
     <div id="scroll-progress" aria-hidden="true"></div>
     <a href="#contenu" class="skip-link">Aller au contenu</a>
 
@@ -58,107 +59,110 @@
         <p class="mt-auto text-xs text-neutral-500">Axel Plais</p>
     </nav>
 
-    <main id="contenu" tabindex="-1" class="px-5 md:px-12 pt-32 md:pt-40 pb-16 md:pb-24">
-        <div class="page-wrap">
-
-            <a href="index.html#experiences" class="inline-flex items-center gap-3 text-xs text-neutral-500 hover:text-accent transition">Retour aux expériences</a>
-
-            <!-- Barre de titre -->
-            <div class="mt-8 flex items-center justify-between gap-4 text-xs text-neutral-400">
-                <div class="flex items-center gap-3 md:gap-4 min-w-0">
-                    <span>Expériences</span>
-                    <span class="w-[2px] h-4 bg-neutral-500 shrink-0"></span>
-                    <span class="text-ink truncate">Projet HYCE</span>
-                </div>
+    <main id="contenu" tabindex="-1">
+        <!-- Ouverture : logo du projet et motif de lignes de la charte HYCE -->
+        <section id="exp-hyce" class="hy-ouverture hy-cadre">
+            <div class="page-wrap hy-ouverture-bas">
+                <a href="index.html#experiences" class="hy-retour">Retour au parcours</a>
+                <h1><span class="sr-only">Projet HYCE</span><svg class="hy-logo" viewBox="126 172 591 250" aria-hidden="true" focusable="false"><path fill="#fff" d="M 383.88 172.99 L 209.12 244.87 L 201.56 290.61 L 126.57 338.70 L 156.78 393.04 C 156.78 393.04 208.32 322.52 249.27 349.55 L 281.48 421.55 L 262.76 327.94 C 262.76 327.94 197.93 314.51 159.41 362.39 L 150.42 345.17 L 217.08 304.73 L 233.55 263.54 Z M 383.88 172.99 "/><path fill="#FF5500" d="M 241.07 281.21 L 281.28 256.93 L 252.51 289.69 Z M 241.07 281.21 "/><path fill="#fff" transform="translate(303.07 354.60)" d="M 4.34 0 L 33.70 0 L 44.29 -24.25 L 77.37 -24.25 L 66.76 0 L 95.87 0 L 125.5 -67.67 L 96.39 -67.67 L 84.90 -41.5 L 61.53 -41.5 L 45.96 -28.09 L 63.32 -67.67 L 33.82 -67.67 Z M 4.34 0 "/><path fill="#fff" transform="translate(403.30 354.60)" d="M 35.5 0 L 64.98 0 L 79.03 -32.17 L 127.28 -67.67 L 94.48 -67.67 L 72.76 -51.70 L 65.10 -67.67 L 32.29 -67.67 L 49.67 -32.17 Z M 35.5 0 "/><path fill="#fff" transform="translate(497.39 354.60)" d="M 19.40 -31.03 L 19.40 -31.28 C 19.40 -35.35 20.42 -39.57 22.59 -43.92 C 24.76 -48.26 27.70 -52.09 31.40 -55.67 C 34.98 -59.10 39.32 -61.92 44.17 -64.21 C 49.03 -66.51 54.14 -67.67 59.5 -67.67 L 122.68 -67.67 C 119.62 -64.34 116.68 -61.28 113.75 -58.46 C 110.68 -55.67 107.5 -52.98 103.92 -50.43 L 64.09 -50.43 C 62.29 -50.43 60.39 -49.79 58.46 -48.76 C 56.56 -47.75 54.76 -46.34 53.23 -44.68 C 51.70 -42.89 50.43 -40.98 49.40 -38.93 C 48.39 -36.89 48 -34.85 48 -32.81 C 47.75 -27.95 49.03 -24.12 51.70 -21.32 C 54.26 -18.51 58.46 -17.23 64.09 -17.23 L 100.60 -17.23 C 98.18 -14.29 95.5 -11.35 92.68 -8.29 C 89.75 -5.23 86.31 -2.54 82.46 0 L 70.21 0 C 63.84 0 57.70 -0.39 51.57 -1.40 C 45.45 -2.29 40.09 -3.95 35.35 -6.25 C 30.51 -8.54 26.68 -11.75 23.75 -15.82 C 20.81 -19.79 19.40 -24.89 19.40 -31.03 Z M 19.40 -31.03 "/><path fill="#fff" transform="translate(594.04 354.60)" d="M 33.82 -67.67 L 4.34 0 L 81.32 0 C 81.32 0 81.96 -0.39 83.23 -1.28 C 84.39 -2.04 85.79 -3.06 87.32 -4.34 C 88.85 -5.62 90.39 -6.89 91.92 -8.29 C 93.45 -9.57 94.73 -10.85 95.75 -11.87 C 95.75 -11.87 96.01 -12.25 96.51 -12.76 C 96.90 -13.28 97.28 -13.78 97.79 -14.42 C 98.18 -14.93 98.56 -15.57 98.95 -16.09 C 99.32 -16.59 99.57 -16.98 99.71 -17.23 L 41.10 -17.23 L 44.43 -24.89 L 74.93 -24.89 L 96.78 -42.12 L 61.40 -42.12 L 46.85 -30.39 L 55.67 -50.43 L 102.78 -50.43 C 103.54 -50.43 104.95 -51.06 106.73 -52.46 C 108.51 -53.75 110.31 -55.40 112.21 -57.32 C 114.14 -59.10 115.92 -61.03 117.57 -62.93 C 119.25 -64.85 120.39 -66.39 121.15 -67.67 Z M 33.82 -67.67 "/></svg></h1>
+                <p class="hy-phrase">HYCE rétrofite une voiture de course vers un moteur thermique à hydrogène, pour démocratiser cette technologie par le sport automobile.</p>
             </div>
-            <!-- Présentation du projet HYCE -->
-            <div id="exp-hyce" class="mt-10 md:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-6 md:gap-8 lg:gap-12 py-10 md:py-16 border-t border-neutral-800">
-                <div class="lg:col-span-3 text-xs text-neutral-500 space-y-1 md:space-y-2">
-                    <div class="text-accent text-sm">HYCE</div>
-                    <div class="text-ink">Hydrogen + ICE</div>
-                    <div>Association iDrogen, ESTACA</div>
-                    <div>Depuis 2025</div>
-                    <div>Environ 30 étudiants</div>
-                </div>
-                <div class="lg:col-span-9">
-                    <h1 class="font-serif font-semibold tracking-tight text-6xl md:text-8xl text-ink leading-none">Projet HYCE</h1>
-                    <p class="mt-8 font-serif text-2xl md:text-4xl leading-snug text-ink max-w-3xl">
-                        HYCE rétrofite une voiture de course vers un moteur thermique à hydrogène, pour démocratiser cette technologie par le sport automobile.
-                    </p>
-                    <p class="mt-8 max-w-2xl text-neutral-400 leading-relaxed">HYCE réunit une trentaine d’étudiants de l’ESTACA autour d’un moteur Renault MR18 converti à l’hydrogène. J’ai rejoint le pôle moteur en février 2025, puis le pôle sponsoring en octobre 2025, dont je suis responsable depuis août 2026.</p>
-                    <dl class="mt-8 md:mt-10 grid grid-cols-1 sm:grid-cols-[9rem_1fr] gap-x-6 gap-y-3 border-t border-neutral-800 pt-6 max-w-2xl">
-                        <dt class="text-xs text-neutral-500 pt-0.5">Distinction</dt>
-                        <dd class="text-ink">Prix Coup de Cœur du Jury <span class="block text-sm text-neutral-500">Grand Challenge des Écoles d'Ingénieurs, Paris</span></dd>
-                        <dt class="text-xs text-neutral-500 pt-0.5">Finale</dt>
-                        <dd class="text-ink">SIA Powertrain <span class="block text-sm text-neutral-500">Grand Palais, Lille, juin 2026</span></dd>
+        </section>
+
+        <!-- L'équipe et la fiche du projet -->
+        <section class="hy-cadre">
+            <div class="page-wrap">
+                <figure class="hy-equipe">
+                    <picture><source srcset="img/hyce/equipe-1100.avif 1100w, img/hyce/equipe.avif 2200w" sizes="(min-width: 1700px) 1600px, 95vw" type="image/avif"><source srcset="img/hyce/equipe-1100.webp 1100w, img/hyce/equipe.webp 2200w" sizes="(min-width: 1700px) 1600px, 95vw" type="image/webp"><img width="2200" height="1323" fetchpriority="high" decoding="async" src="img/hyce/equipe.jpg" alt="Les membres de l’équipe HYCE en T-shirt du projet, assis et debout sur deux rangs"></picture>
+                    <figcaption class="hy-legende">L’équipe HYCE. Photo&nbsp;: projet HYCE</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="hy-cadre hy-section">
+            <div class="page-wrap hy-duo">
+                <h2 class="hy-titre">Trente étudiants, <span class="hy-barre">un moteur</span></h2>
+                <div>
+                    <p class="hy-texte">HYCE réunit une trentaine d’étudiants de l’ESTACA autour d’un moteur Renault MR18 converti à l’hydrogène. J’ai rejoint le pôle moteur en février 2025, puis le pôle sponsoring en octobre 2025, dont je suis responsable depuis août 2026.</p>
+                    <dl class="hy-fiche">
+                        <div><dt>Nom</dt><dd>Hydrogen + ICE</dd></div>
+                        <div><dt>Association</dt><dd>iDrogen, ESTACA</dd></div>
+                        <div><dt>Depuis</dt><dd>2025</dd></div>
+                        <div><dt>Moteur</dt><dd>Renault MR18</dd></div>
                     </dl>
-                    <!-- Accès direct aux deux pôles -->
-                    <div class="mt-8 flex flex-wrap gap-3 text-xs">
-                        <a href="#exp-sponso" class="border border-neutral-600 px-4 py-3 text-ink hover:border-accent hover:text-accent transition">Pôle sponsoring</a>
-                        <a href="#exp-moteur" class="border border-neutral-600 px-4 py-3 text-ink hover:border-accent hover:text-accent transition">Pôle moteur</a>
+                    <div class="hy-liens">
+                        <a href="#exp-sponso" class="hy-lien">Pôle sponsoring</a>
+                        <a href="#exp-moteur" class="hy-lien">Pôle moteur</a>
+                        <a href="https://www.projet-hyce.com/" target="_blank" rel="noopener" class="hy-lien hy-lien--contour">projet-hyce.com<span class="sr-only"> (nouvel onglet)</span></a>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <!-- 02.2 · Pôle sponsoring -->
-            <article id="exp-sponso" class="scroll-mt-8 grid grid-cols-1 lg:grid-cols-12 gap-6 md:gap-8 lg:gap-12 py-10 md:py-16 border-t border-neutral-800">
-                <div class="lg:col-span-3 text-xs text-neutral-500 space-y-1 md:space-y-2">
-                    <div class="text-ink">Responsable du pôle</div>
-                    <div>Octobre 2025 à aujourd’hui</div>
-                    <div>Responsable depuis août 2026</div>
+        <!-- Pôle sponsoring -->
+        <article id="exp-sponso" class="hy-bleu hy-cadre hy-section">
+            <div class="page-wrap hy-duo">
+                <div>
+                    <h2 class="hy-titre">Pôle <span class="hy-barre">sponsoring</span></h2>
+                    <p class="hy-role">Responsable du pôle depuis août 2026, membre depuis octobre 2025</p>
+                    <p class="hy-texte">Je trouve les partenaires qui financent la voiture et je coordonne l’équipe qui les démarche.</p>
+                    <ul class="hy-taches">
+                        <li>Définition de la stratégie de sponsoring et pilotage de la prospection</li>
+                        <li>Coordination de l’équipe du pôle&nbsp;: répartition des missions et suivi de l’avancement</li>
+                        <li>Négociation des partenariats financiers et techniques</li>
+                        <li>Création des supports de prospection et suivi des mécènes</li>
+                        <li>Lien avec les chefs de projet et gestion des inscriptions aux concours étudiants</li>
+                    </ul>
                 </div>
-                <div class="lg:col-span-9 max-w-3xl">
-                    <div>
-                        <h2 class="font-serif font-semibold tracking-tight text-3xl md:text-5xl text-ink leading-tight mb-4 md:mb-6">Pôle sponsoring</h2>
-                        <p class="text-neutral-400 leading-relaxed mb-6">Membre d’octobre 2025 à juillet 2026, puis responsable du pôle : je trouve les partenaires qui financent la voiture et je coordonne l’équipe qui les démarche.</p>
-                        <ul class="space-y-2 text-sm text-neutral-400">
-                            <li class="flex gap-3"><span class="text-accent mt-[2px]" aria-hidden="true">▪</span><span>Définition de la stratégie de sponsoring et pilotage de la prospection</span></li>
-                            <li class="flex gap-3"><span class="text-accent mt-[2px]" aria-hidden="true">▪</span><span>Coordination de l'équipe du pôle : répartition des missions et suivi de l'avancement</span></li>
-                            <li class="flex gap-3"><span class="text-accent mt-[2px]" aria-hidden="true">▪</span><span>Négociation des partenariats financiers et techniques</span></li>
-                            <li class="flex gap-3"><span class="text-accent mt-[2px]" aria-hidden="true">▪</span><span>Création des supports de prospection et suivi des mécènes</span></li>
-                            <li class="flex gap-3"><span class="text-accent mt-[2px]" aria-hidden="true">▪</span><span>Lien avec les chefs de projet et gestion des inscriptions aux concours étudiants</span></li>
-                        </ul>
-                        <p class="mt-6 text-xs text-neutral-500">Stratégie, négociation, management, communication</p>
-                    </div>
-                    <!-- Emplacement visuel (Visuel à venir : support de prospection, légende : Support de prospection du pôle sponsoring) : remettre un bloc image ici quand il existe -->
-                </div>
-            </article>
+                <figure class="hy-colle">
+                    <picture><source srcset="img/hyce/amphi-800.avif 800w, img/hyce/amphi.avif 1500w" sizes="(min-width: 1024px) 55vw, 95vw" type="image/avif"><source srcset="img/hyce/amphi-800.webp 800w, img/hyce/amphi.webp 1500w" sizes="(min-width: 1024px) 55vw, 95vw" type="image/webp"><img width="1500" height="1002" loading="lazy" decoding="async" src="img/hyce/amphi.jpg" alt="Un membre de HYCE, de dos en T-shirt du projet, face à un amphithéâtre rempli d’étudiants"></picture>
+                    <figcaption class="hy-legende">Présentation du projet en amphi. Photo&nbsp;: projet HYCE</figcaption>
+                </figure>
+            </div>
+        </article>
 
-            <!-- 02.3 · Pôle moteur -->
-            <article id="exp-moteur" class="scroll-mt-8 grid grid-cols-1 lg:grid-cols-12 gap-6 md:gap-8 lg:gap-12 py-10 md:py-16 border-t border-neutral-800">
-                <div class="lg:col-span-3 text-xs text-neutral-500 space-y-1 md:space-y-2">
-                    <div class="text-ink">Membre</div>
-                    <div>Février 2025 à aujourd’hui</div>
-                    <div>Moteur Renault MR18</div>
+        <!-- Pôle moteur -->
+        <article id="exp-moteur" class="hy-cadre hy-section">
+            <div class="page-wrap hy-duo hy-duo--inverse">
+                <div>
+                    <h2 class="hy-titre">Pôle <span class="hy-barre">moteur</span></h2>
+                    <p class="hy-role">Membre depuis février 2025</p>
+                    <p class="hy-texte">Faire tourner un moteur essence à l’hydrogène demande de revoir toute l’alimentation. Mon travail porte sur l’injection&nbsp;: son mode, ses injecteurs et son pilotage.</p>
+                    <ul class="hy-taches">
+                        <li>Étude comparative des modes d’injection hydrogène (directe ou indirecte) et choix de l’injection indirecte PFI</li>
+                        <li>Dimensionnement et sélection des injecteurs&nbsp;: calcul du débit requis, comparatif des injecteurs du marché</li>
+                        <li>Recherches sur le pilotage de l’injection par l’ECU&nbsp;: stratégie parallèle ou étagée, comparatif des calculateurs</li>
+                        <li>Préparation et rétrofit du moteur Renault MR18 en vue de sa conversion à l’hydrogène</li>
+                    </ul>
                 </div>
-                <div class="lg:col-span-9 max-w-3xl">
-                    <div>
-                        <h2 class="font-serif font-semibold tracking-tight text-3xl md:text-5xl text-ink leading-tight mb-4 md:mb-6">Pôle moteur</h2>
-                        <p class="text-neutral-400 leading-relaxed mb-6">Faire tourner un moteur essence à l’hydrogène demande de revoir toute l’alimentation. Mon travail porte sur l’injection : son mode, ses injecteurs et son pilotage.</p>
-                        <ul class="space-y-2 text-sm text-neutral-400">
-                            <li class="flex gap-3"><span class="text-accent mt-[2px]" aria-hidden="true">▪</span><span>Étude comparative des modes d'injection hydrogène (directe vs indirecte) et choix de l'injection indirecte PFI</span></li>
-                            <li class="flex gap-3"><span class="text-accent mt-[2px]" aria-hidden="true">▪</span><span>Dimensionnement et sélection des injecteurs : calcul du débit requis, comparatif des injecteurs du marché</span></li>
-                            <li class="flex gap-3"><span class="text-accent mt-[2px]" aria-hidden="true">▪</span><span>Recherches sur le pilotage de l'injection par l'ECU : stratégie parallèle ou étagée, comparatif des calculateurs</span></li>
-                            <li class="flex gap-3"><span class="text-accent mt-[2px]" aria-hidden="true">▪</span><span>Préparation et rétrofit du moteur Renault MR18 en vue de sa conversion à l'hydrogène</span></li>
-                        </ul>
-                        <p class="mt-6 text-xs text-neutral-500">Injection H₂, PFI, ECU, dimensionnement</p>
-                    </div>
-                    <!-- Emplacement visuel (Photo à venir : moteur ou schéma d’injection, légende : Moteur Renault MR18 et injection hydrogène) : remettre un bloc image ici quand il existe -->
-                </div>
-            </article>
+                <figure class="hy-colle">
+                    <picture><source srcset="img/hyce/salon-moteur-800.avif 800w, img/hyce/salon-moteur.avif 1600w" sizes="(min-width: 1024px) 55vw, 95vw" type="image/avif"><source srcset="img/hyce/salon-moteur-800.webp 800w, img/hyce/salon-moteur.webp 1600w" sizes="(min-width: 1024px) 55vw, 95vw" type="image/webp"><img width="1600" height="1066" loading="lazy" decoding="async" src="img/hyce/salon-moteur.jpg" alt="Discussion entre visiteurs et étudiants autour d’un moteur exposé sur un stand"></picture>
+                    <figcaption class="hy-legende">Autour d’un moteur exposé au congrès SIA Powertrain, juin 2026. Photo&nbsp;: projet HYCE</figcaption>
+                </figure>
+            </div>
+        </article>
 
-            <!-- Navigation entre expériences -->
-            <nav aria-label="Navigation entre expériences" class="mt-16 md:mt-24 grid grid-cols-1 md:grid-cols-2 border-y border-neutral-800">
-                <a href="stage-mcc.html" class="group py-6 md:py-8 md:pr-8 border-b md:border-b-0 md:border-r border-neutral-800">
-                    <div class="text-xs text-neutral-500">Précédent</div>
-                    <div class="mt-2 font-serif font-semibold tracking-tight text-3xl md:text-4xl text-ink group-hover:text-accent transition">Stage chez Méhari Club Cassis</div>
-                </a>
-                <a href="projet-quart-avant.html" class="group py-6 md:py-8 md:pl-8 md:text-right">
-                    <div class="text-xs text-neutral-500">Suivant</div>
-                    <div class="mt-2 font-serif font-semibold tracking-tight text-3xl md:text-4xl text-ink group-hover:text-accent transition">Boîtier de roue avant</div>
-                </a>
-            </nav>
-        </div>
+        <!-- Prix -->
+        <section class="hy-cadre hy-section" style="padding-top:0">
+            <div class="page-wrap">
+                <figure>
+                    <picture><source srcset="img/hyce/prix-sia-800.avif 800w, img/hyce/prix-sia.avif 1282w" sizes="(min-width: 1700px) 1600px, 95vw" type="image/avif"><source srcset="img/hyce/prix-sia-800.webp 800w, img/hyce/prix-sia.webp 1282w" sizes="(min-width: 1700px) 1600px, 95vw" type="image/webp"><img width="1282" height="701" loading="lazy" decoding="async" src="img/hyce/prix-sia.jpg" alt="Remise des prix sur scène : huit personnes, dont deux étudiants qui tiennent leur récompense"></picture>
+                    <figcaption class="hy-legende">Remise des prix du congrès SIA Powertrain, Lille, juin 2026. Photo&nbsp;: ESTACA</figcaption>
+                </figure>
+                <div class="hy-duo" style="margin-top:3.5rem">
+                    <h2 class="hy-titre">Primé <span class="hy-barre">deux fois</span> en 2026</h2>
+                    <ul class="hy-prix" style="margin-top:0">
+                        <li><strong>Coup de Cœur du Jury et 2<sup>e</sup> de la catégorie Écomobilité</strong><span>Grand Challenge des Écoles d’Ingénieurs de L’Usine Nouvelle, Paris</span></li>
+                        <li><strong>2<sup>e</sup> prix du Student Poster Challenge</strong><span>Congrès SIA Powertrain, Grand Palais, Lille</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <nav aria-label="Navigation entre expériences" class="hy-suite">
+            <a href="stage-mcc.html"><span>Précédent</span><strong>Stage chez Méhari Club Cassis</strong></a>
+            <a href="projet-quart-avant.html"><span>Suivant</span><strong>Boîtier de roue avant</strong></a>
+        </nav>
     </main>
 
     <!-- CONTACT + CARTOUCHE (identique sur toutes les pages) -->
@@ -182,7 +186,7 @@
             <div class="p-3 border-r border-b md:border-b-0 border-paper/[.22]"><div class="text-footmuted mb-1">Titre</div><div class="text-paper">Projet HYCE</div></div>
             <div class="p-3 border-b md:border-b-0 md:border-r border-paper/[.22]"><div class="text-footmuted mb-1">Auteur</div><div class="text-paper">A. Plais</div></div>
             <div class="p-3 border-r border-b md:border-b-0 border-paper/[.22]"><div class="text-footmuted mb-1">Échelle</div><div class="text-paper">1:1</div></div>
-            <div class="p-3 border-b md:border-b-0 md:border-r border-paper/[.22]"><div class="text-footmuted mb-1">Rév.</div><div class="text-paper">2026.11</div></div>
+            <div class="p-3 border-b md:border-b-0 md:border-r border-paper/[.22]"><div class="text-footmuted mb-1">Rév.</div><div class="text-paper">2026.12</div></div>
             <div class="p-3 col-span-2 md:col-span-1"><div class="text-footmuted mb-1">Droits</div><div class="text-paper">© 2026 Axel Plais</div></div>
         </div>
     </footer>

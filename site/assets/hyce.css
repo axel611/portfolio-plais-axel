@@ -1,0 +1,116 @@
+/* ===== Page HYCE : charte graphique du projet (noir, bleu #1010FF, orange #FF5500, Poppins) =====
+   Chargé seulement par hyce.html, après style.css. Le reste du site garde sa propre charte. */
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/poppins-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 600; font-display: swap; src: url('fonts/poppins-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: italic; font-weight: 800; font-display: swap; src: url('fonts/poppins-latin-800-italic.woff2') format('woff2'); }
+
+.hyce {
+    --bleu: #1010FF;
+    --orange: #FF5500;
+    --gris: #C9C9D6;
+    --paper: #000;
+    --ink: #fff;
+    --accent: var(--bleu);
+    font-family: Poppins, Arial, sans-serif;
+    font-size-adjust: none;
+    background: #000;
+    color: #fff;
+    color-scheme: dark;
+}
+.hyce ::selection { background: var(--orange); color: #000; }
+.hyce :is(a, button, img):focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+
+/* En-tête et menus partagés, repassés en noir et bleu */
+.hyce #scroll-progress { background: var(--orange); }
+.hyce #site-header .header-id > div { color: #fff; }
+.hyce #site-header .header-id > div + div { color: var(--gris); }
+.hyce .nav-pill { border-color: rgba(255, 255, 255, .25); }
+.hyce .nav-pill .nav-link, .hyce .nav-pill .nav-link:is(:hover, .is-hot, .is-active) { color: #fff; }
+.hyce .nav-hover { border-color: rgba(255, 255, 255, .6); background: rgba(255, 255, 255, .1); }
+.hyce .header-cv { color: #fff; border-color: rgba(255, 255, 255, .6); }
+.hyce .header-cv:hover, .hyce #site-header.is-scrolled .header-cv:hover { background: #fff; color: #000; }
+.hyce nav a[aria-current] { text-decoration-color: var(--orange); }
+.hyce #menu-btn { background: var(--bleu); }
+.hyce #menu-btn span { background: #fff; }
+.hyce #mobile-menu { background: #000; }
+.hyce #mobile-menu a { border-color: rgba(255, 255, 255, .25); }
+.hyce #mobile-menu span { font-family: inherit; font-weight: 600; color: #fff; }
+.hyce #mobile-menu p { color: var(--gris); }
+
+/* Titres : capitales italiques, barre orange derrière un mot comme dans les supports du projet */
+.hy-titre { margin: 0; font-weight: 800; font-style: italic; text-transform: uppercase; line-height: 1.08; letter-spacing: -.01em; font-size: clamp(2rem, 5.2vw, 4.75rem); overflow-wrap: break-word; }
+.hy-barre { background: linear-gradient(var(--orange), var(--orange)) 0 88% / 100% .34em no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.hy-cadre { padding-inline: 1.25rem; }
+.hy-section { padding-block: 4.5rem; }
+.hy-texte { font-size: 1rem; line-height: 1.7; color: var(--gris); max-width: 40rem; }
+.hy-legende { margin-top: .75rem; font-size: .875rem; line-height: 1.5; color: var(--gris); }
+.hyce figure { margin: 0; }
+.hyce main img { display: block; width: 100%; height: auto; }
+
+.hy-duo { display: grid; gap: 2rem; }
+
+/* Ouverture */
+.hy-ouverture { position: relative; padding-top: 7.5rem; background: #000 url('../img/hyce/lignes.webp') 60% 100% / auto 16rem no-repeat; }
+.hy-retour { display: inline-block; font-size: .9375rem; color: var(--gris); }
+.hy-retour:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.hy-logo { display: block; width: 100%; max-width: 62rem; height: auto; margin-top: 2.5rem; }
+.hy-phrase { margin: 2.5rem 0 0; max-width: 46rem; font-size: clamp(1.25rem, 2.1vw, 2rem); line-height: 1.4; font-weight: 600; text-wrap: balance; }
+.hy-ouverture-bas { padding-bottom: 16rem; }
+
+/* Présentation */
+.hyce .hy-equipe { margin-top: -4rem; position: relative; }
+.hy-fiche { display: grid; gap: 1.5rem 2rem; margin: 2.5rem 0 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hy-fiche dt { font-size: .875rem; color: var(--gris); }
+.hy-fiche dd { margin: .15rem 0 0; font-weight: 600; line-height: 1.4; }
+.hy-liens { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }
+.hy-lien { padding: .8rem 1.25rem; font-size: .9375rem; font-weight: 600; background: var(--bleu); color: #fff; transition: background-color .2s ease, color .2s ease; }
+.hy-lien:hover { background: #fff; color: #000; }
+.hy-lien--contour { background: none; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .6); }
+
+/* Prix */
+.hy-prix { list-style: none; margin: 2.5rem 0 0; padding: 0; }
+.hy-prix li { padding-block: 1.25rem; border-top: 1px solid rgba(255, 255, 255, .3); }
+.hy-prix strong { display: block; font-size: 1.25rem; font-weight: 600; line-height: 1.35; }
+.hy-prix span { display: block; margin-top: .25rem; font-size: .9375rem; color: var(--gris); }
+
+/* Pôles : le sponsoring sur bleu, le moteur sur noir */
+.hy-bleu { background: var(--bleu); --gris: #E4E4FF; }
+.hy-role { margin: 1rem 0 1.75rem; font-weight: 600; }
+.hy-taches { list-style: none; margin: 1.75rem 0 0; padding: 0; max-width: 40rem; }
+.hy-taches li { padding-block: .85rem; border-top: 1px solid rgba(255, 255, 255, .3); line-height: 1.5; }
+
+/* Pages voisines */
+.hy-suite { display: grid; border-top: 1px solid rgba(255, 255, 255, .3); }
+.hy-suite a { padding: 2rem 1.25rem; transition: background-color .2s ease; }
+.hy-suite a:hover { background: var(--bleu); }
+.hy-suite a + a { border-top: 1px solid rgba(255, 255, 255, .3); }
+.hy-suite span { display: block; font-size: .9375rem; color: var(--gris); }
+.hy-suite strong { display: block; margin-top: .4rem; font-size: 1.5rem; font-weight: 600; line-height: 1.25; }
+
+/* Pied de page partagé */
+.hyce footer#contact { background: #000; border-color: rgba(255, 255, 255, .3); color: #fff; }
+.hyce footer#contact h2 { font-family: inherit; font-weight: 800; font-style: italic; text-transform: uppercase; font-size: clamp(2rem, 5.2vw, 4.75rem); }
+.hyce footer#contact a { text-decoration-color: var(--orange); }
+.hyce footer#contact :is(a, button):hover { color: #fff; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 4px; }
+.hyce footer#contact .text-footmuted { color: var(--gris); }
+.hyce footer#contact .text-footaccent { color: #fff; }
+
+/* Visionneuse */
+.hyce .lb-dialog figcaption, .hyce .lb-close { color: #fff; }
+
+@media (min-width: 768px) {
+    .hy-cadre { padding-inline: 3rem; }
+    .hy-section { padding-block: 7rem; }
+    .hy-ouverture { padding-top: 9rem; background-size: 100% auto; background-position: 50% 100%; }
+    .hy-ouverture-bas { padding-bottom: 41vw; }
+    .hyce .hy-equipe { margin-top: -20vw; }
+    .hy-suite { grid-template-columns: 1fr 1fr; }
+    .hy-suite a { padding: 3rem; }
+    .hy-suite a + a { border-top: 0; border-left: 1px solid rgba(255, 255, 255, .3); text-align: right; }
+}
+@media (min-width: 1024px) {
+    .hy-duo { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; align-items: start; }
+    .hy-duo--inverse { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+    .hy-duo--inverse > figure { order: -1; }
+    .hy-colle { position: sticky; top: 6rem; }
+}
