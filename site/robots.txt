@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://SITE-A-REMPLACER.netlify.app/sitemap.xml
+Sitemap: https://portfolio-plais-axel.axeplais.workers.dev/sitemap.xml
