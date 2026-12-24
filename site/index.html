@@ -24,7 +24,7 @@
     <link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23b">
-    <link rel="stylesheet" href="assets/style.css?v=2026-12-24d">
+    <link rel="stylesheet" href="assets/style.css?v=2026-12-24e">
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Person","name":"Axel Plais","jobTitle":"Élève-ingénieur, filière automobile","alumniOf":{"@type":"CollegeOrUniversity","name":"ESTACA"},"email":"mailto:axel.plais@estaca.eu","url":"https://portfolio-plais-axel.axeplais.workers.dev/","image":"https://portfolio-plais-axel.axeplais.workers.dev/img/partage.png","sameAs":["https://www.linkedin.com/in/axel-plais-408740374/"]}
     </script>
@@ -73,17 +73,21 @@
         </section>
 
 
-        <!-- 01 PROFIL : ce que je veux faire, puis ce que je sais faire -->
-        <section id="about" class="py-16 md:py-24 px-5 md:px-12 bg-neutral-900/30 border-y border-neutral-800">
-            <div class="page-wrap">
-
-                <div class="projet-pro">
-                    <h2 class="font-serif font-semibold tracking-tight text-5xl md:text-7xl leading-[.95] text-ink">Ce que je veux faire</h2>
-                    <div>
-                        <p class="projet-pro-but">Travailler sur des motorisations qui polluent moins, de la conception aux essais.</p>
-                        <p class="projet-pro-suite">J’aime la mécanique, mais le transport pèse lourd dans les émissions. C’est ce qui m’a conduit à l’ESTACA, puis au projet HYCE, où nous convertissons une voiture de course à l’hydrogène.</p>
+        <!-- 01 PROFIL : la bannière avec mes ambitions, puis ce que je sais faire -->
+        <section id="about" class="bg-neutral-900/30 border-b border-neutral-800">
+            <div class="banniere px-5 md:px-12">
+                <picture><source srcset="img/accueil/foret-1200.avif 1200w, img/accueil/foret.avif 2200w" sizes="(max-width: 767px) 200vw, 100vw" type="image/avif"><source srcset="img/accueil/foret-1200.webp 1200w, img/accueil/foret.webp 2200w" sizes="(max-width: 767px) 200vw, 100vw" type="image/webp"><img width="2200" height="1237" loading="lazy" decoding="async" src="img/accueil/foret.jpg" alt=""></picture>
+                <div class="page-wrap">
+                    <h2 class="font-serif font-semibold tracking-tight">Être un ingénieur utile à&nbsp;l’environnement</h2>
+                    <div class="banniere-texte">
+                        <p>Je commence par l’automobile, parce que le transport pèse lourd dans les émissions. Avec HYCE, je vois déjà ce qu’il faut pour transformer une voiture&nbsp;: des calculs, de l’atelier et des partenaires à convaincre.</p>
+                        <p>Plus tard, je veux mettre tout ça au service de l’environnement, dans l’automobile ou ailleurs.</p>
                     </div>
                 </div>
+            </div>
+            <div class="px-5 md:px-12"><p class="page-wrap banniere-credit">Photo&nbsp;: <a href="https://unsplash.com/photos/an-aerial-view-of-a-road-through-a-forest-5elP5RFDuKQ" target="_blank" rel="noopener">Evin Keller, Unsplash<span class="sr-only"> (nouvel onglet)</span></a></p></div>
+            <div class="pb-16 md:pb-24 px-5 md:px-12">
+            <div class="page-wrap">
 
                 <h3 id="competences" class="mt-16 md:mt-24 mb-8 font-serif font-semibold tracking-tight text-3xl md:text-4xl text-ink">Ce que je sais faire</h3>
                 <dl class="reperes">
@@ -139,6 +143,7 @@
                     <div><dt>Sport</dt><dd>Badminton en club depuis 8 ans</dd></div>
                     <div><dt>Curiosité</dt><dd>Sciences, innovation, actualité</dd></div>
                 </dl>
+            </div>
             </div>
         </section>
 
