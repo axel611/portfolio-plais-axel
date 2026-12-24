@@ -283,29 +283,29 @@ html { scroll-padding-top: 5.5rem; }
 .savoir-preuve figcaption { margin-top: .75rem; font-size: .9375rem; line-height: 1.4; color: #62625D; }
 
 /* Bannière photo : titre et texte clairs sur une photo assombrie, d'un bord à l'autre */
-.banniere { position: relative; overflow: hidden; padding-block: 6rem 4rem; background: #12130F; color: #F2F1EC; }
+.banniere { position: relative; overflow: hidden; padding-block: 4rem 2.5rem; background: #12130F; color: #F2F1EC; }
 .banniere picture { display: block; position: absolute; inset: 0; }
 .banniere img { width: 100%; height: 100%; object-fit: cover; }
 .banniere picture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(16, 24, 18, .42), rgba(16, 24, 18, .74)); }
 .banniere .page-wrap { position: relative; }
-.banniere h2 { font-size: clamp(3rem, 7.4vw, 9rem); line-height: .95; text-wrap: balance; }
-.banniere-texte { display: grid; gap: 1.25rem 3rem; margin-top: 2.5rem; font-size: 1.25rem; line-height: 1.6; }
+.banniere h2 { font-size: clamp(2.75rem, 5.4vw, 6.5rem); line-height: .95; text-wrap: balance; }
+.banniere-texte { display: grid; gap: 1.25rem 3rem; margin-top: 1.75rem; font-size: 1.25rem; line-height: 1.6; }
 .banniere-texte p { max-width: 42rem; text-wrap: pretty; }
 .banniere-credit { padding-top: .75rem; font-size: .9375rem; color: #62625D; }
 .banniere-credit a { text-decoration: underline; text-underline-offset: 4px; }
 .banniere-credit a:hover { color: var(--ink); }
-@media (min-width: 768px) { .banniere { padding-block: 9rem 6rem; } }
-@media (min-width: 1024px) { .banniere-texte { grid-template-columns: 7fr 5fr; margin-top: 3.5rem; } }
+@media (min-width: 768px) { .banniere { padding-block: 5rem 4rem; } }
+@media (min-width: 1024px) { .banniere-texte { grid-template-columns: 7fr 5fr; margin-top: 2.25rem; } }
 
 /* Variante verte : aplat vert à gauche, fondu vers la photo à droite (en bas vers le haut sur téléphone) */
-.banniere-verte { display: flex; align-items: flex-end; min-height: 30rem; padding-block: 5rem 3rem; background: var(--accent); }
+.banniere-verte { display: flex; align-items: flex-end; min-height: 22rem; padding-block: 3rem 2rem; background: var(--accent); }
 .banniere-verte .page-wrap { width: 100%; }
 .banniere-verte picture { bottom: 30%; }
 .banniere-verte img { object-position: 100% 72%; }
 .banniere-verte picture::after { background: linear-gradient(rgba(31, 92, 58, .1), rgba(31, 92, 58, .25) 40%, #1F5C3A 98%); }
-.banniere-verte h2 { max-width: 8.6em; font-size: clamp(3rem, 6vw, 7.25rem); }
+.banniere-verte h2 { max-width: 8.6em; }
 @media (min-width: 768px) {
-    .banniere-verte { align-items: center; min-height: 36rem; padding-block: 5rem; }
+    .banniere-verte { align-items: center; min-height: 26rem; padding-block: 4rem; }
     .banniere-verte picture { bottom: 0; left: 34%; }
     .banniere-verte picture::after { background: linear-gradient(90deg, #1F5C3A 1.5%, rgba(31, 92, 58, .94) 11%, rgba(31, 92, 58, .74) 26%, rgba(31, 92, 58, .3) 48%, rgba(31, 92, 58, .05) 77%); }
 }
