@@ -282,6 +282,16 @@ html { scroll-padding-top: 5.5rem; }
 .savoir-preuve img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .savoir-preuve figcaption { margin-top: .75rem; font-size: .9375rem; line-height: 1.4; color: #62625D; }
 
+/* Projet professionnel : même grille 5/7 que les listes en dessous */
+.projet-pro { display: grid; gap: 2rem; }
+.projet-pro h2 { text-wrap: balance; }
+.projet-pro-but {
+    max-width: 24em; font-family: 'Barlow Semi Condensed', 'Arial Narrow', sans-serif; font-weight: 500;
+    font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.5rem); line-height: 1.2; letter-spacing: -.01em; color: var(--accent); text-wrap: balance;
+}
+.projet-pro-suite { margin-top: 1.5rem; max-width: 42rem; font-size: 1.125rem; line-height: 1.65; color: #3D3D39; text-wrap: pretty; }
+@media (min-width: 1024px) { .projet-pro { grid-template-columns: 5fr 7fr; column-gap: 3rem; } }
+
 .reperes { border-top: 1px solid var(--ink); }
 .reperes > div { padding: 1rem 0; border-bottom: 1px solid #D3D3CE; }
 .reperes dt { font-weight: 500; color: var(--ink); }
