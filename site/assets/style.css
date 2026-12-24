@@ -298,10 +298,59 @@ html { scroll-padding-top: 5.5rem; }
 }
 @media (min-width: 1536px) { .savoir-titre button { padding: 2rem 0; font-size: 2.5rem; } }
 
-/* ===== Accueil : nom calé sur le haut de la photo, bouton sur le bas ===== */
-@media (min-width: 1024px) {
-    .accueil-texte { display: flex; flex-direction: column; }
-    .accueil-texte h1 { margin-top: -.14em; }
-    /* 35px : hauteur de la légende sous la photo */
-    .accueil-actions { margin-top: auto; padding-top: 2.5rem; margin-bottom: 35px; }
+/* ===== Accueil : couverture verte, puis bandeau clair avec les projets ===== */
+.couv { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+.couv-haut {
+    flex: 1; container-type: inline-size;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 7rem 1.25rem 3.5rem; text-align: center;
+    background: var(--accent); color: var(--paper);
 }
+.couv h1 {
+    font-family: 'Barlow Semi Condensed', 'Arial Narrow', sans-serif; font-weight: 600;
+    font-size: clamp(4rem, min(28cqw, 31svh), 20rem); line-height: .85; letter-spacing: -.025em; white-space: nowrap;
+}
+.couv-statut { margin-top: 2rem; font-size: 1.375rem; line-height: 1.35; text-wrap: balance; }
+.couv-phrase { margin-top: 1rem; max-width: 38rem; font-size: 1.125rem; line-height: 1.55; color: #DDE6DC; text-wrap: balance; }
+.couv-cv { margin-top: 2rem; padding: .85rem 1.4rem; background: var(--paper); color: var(--accent); font-size: .9375rem; font-weight: 500; transition: background-color .2s ease, color .2s ease; }
+.couv-cv:hover { background: var(--ink); color: var(--paper); }
+.couv .couv-haut a:focus-visible { outline-color: var(--paper); }
+.couv-projets { list-style: none; margin: 0; padding: 0 1.25rem; background: var(--paper); }
+.couv-projets li + li { border-top: 1px solid #C9C8C1; }
+.couv-projets a { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 100%; padding: 1.25rem 0; }
+.couv-projets strong { display: block; font-family: 'Barlow Semi Condensed', 'Arial Narrow', sans-serif; font-weight: 600; font-size: 1.5rem; line-height: 1.15; transition: color .2s ease; }
+.couv-projets strong + span { display: block; margin-top: .4rem; font-size: 1rem; line-height: 1.4; color: #62625D; }
+.couv-projets svg { flex: none; width: 24px; fill: none; stroke: var(--accent); stroke-width: 2; transition: transform .3s ease; }
+.couv-projets a:hover strong { color: var(--accent); }
+.couv-projets a:hover svg { transform: translateX(4px); }
+@media (min-width: 768px) {
+    .couv-haut { padding-inline: 3rem; }
+    .couv h1 { font-size: clamp(4rem, min(24cqw, 31svh), 20rem); }
+    .couv-projets { padding-inline: 3rem; }
+    .couv-statut { font-size: 1.75rem; }
+}
+@media (min-width: 1024px) {
+    .couv-projets { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .couv-projets li + li { border-top: 0; border-left: 1px solid #C9C8C1; }
+    .couv-projets a { align-items: flex-start; padding: clamp(1.4rem, 6svh, 3.75rem) 1.5rem; }
+    .couv-projets li:first-child a { padding-left: 0; }
+    .couv-projets li:last-child a { padding-right: 0; }
+    .couv-projets strong { font-size: clamp(1.25rem, 1.85vw, 1.75rem); }
+}
+/* Écrans de portable peu hauts : tout tient sans défiler */
+@media (min-width: 1024px) and (max-height: 760px) {
+    .couv-haut { padding-top: 6.25rem; padding-bottom: 2rem; }
+    .couv-statut { margin-top: 1.25rem; font-size: 1.5rem; }
+    .couv-phrase { margin-top: .6rem; }
+    .couv-cv { margin-top: 1.25rem; }
+    .couv-projets a { padding-block: 1.4rem; }
+}
+
+/* En-tête posé sur le vert : texte clair tant qu'on est en haut de la page */
+#site-header.sur-vert:not(.is-scrolled) :is(.header-id, .header-id *, .nav-link) { color: var(--paper); }
+#site-header.sur-vert:not(.is-scrolled) .nav-pill { background: transparent; border-color: rgba(242,241,236,.4); }
+#site-header.sur-vert:not(.is-scrolled) .nav-indicator { opacity: 0 !important; }
+#site-header.sur-vert:not(.is-scrolled) .nav-hover { border-color: rgba(242,241,236,.7); background: rgba(242,241,236,.12); }
+#site-header.sur-vert:not(.is-scrolled) .header-cv { color: var(--paper); border-color: var(--paper); }
+#site-header.sur-vert:not(.is-scrolled) .header-cv:hover { background: var(--paper); color: var(--accent); }
+#site-header.sur-vert:not(.is-scrolled) a:focus-visible { outline-color: var(--paper); }

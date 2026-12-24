@@ -24,7 +24,7 @@
     <link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23b">
-    <link rel="stylesheet" href="assets/style.css?v=2026-12-24">
+    <link rel="stylesheet" href="assets/style.css?v=2026-12-24b">
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Person","name":"Axel Plais","jobTitle":"Élève-ingénieur, filière automobile","alumniOf":{"@type":"CollegeOrUniversity","name":"ESTACA"},"email":"mailto:axel.plais@estaca.eu","url":"https://SITE-A-REMPLACER.netlify.app/","image":"https://SITE-A-REMPLACER.netlify.app/img/perso/photo_axel.jpg","sameAs":["https://www.linkedin.com/in/axel-plais-408740374/"]}
     </script>
@@ -35,7 +35,7 @@
     <a href="#contenu" class="skip-link">Aller au contenu</a>
 
     <!-- EN-TÊTE -->
-    <header id="site-header" class="fixed top-0 w-full z-40 py-6 md:py-8 px-5 md:px-12 flex justify-between items-center">
+    <header id="site-header" class="sur-vert fixed top-0 w-full z-40 py-6 md:py-8 px-5 md:px-12 flex justify-between items-center">
         <a href="#contenu" class="header-id block">
             <div class="text-base font-semibold mb-1">Axel Plais</div>
             <div class="text-xs text-neutral-500 pr-14 md:pr-0">3<sup>e</sup> année ESTACA, filière automobile</div>
@@ -62,28 +62,19 @@
     </nav>
 
     <main id="contenu" tabindex="-1">
-        <!-- ACCUEIL : nom, statut, photo, sans sommaire (le menu suffit) -->
-        <section id="accueil" class="px-5 md:px-12 pt-28 md:pt-36 pb-12 md:pb-16">
-            <div class="page-wrap w-full">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 accueil-grille">
-                    <div class="lg:col-span-8 accueil-texte">
-                        <h1 class="font-serif font-semibold tracking-tight text-[18vw] md:text-[10vw] lg:text-[9vw] leading-[.9] text-ink">Axel Plais</h1>
-                        <p class="mt-6 text-xl md:text-2xl text-ink max-w-xl leading-snug">Élève-ingénieur en 3<sup>e</sup> année à l’ESTACA, filière automobile.</p>
-                        <p class="mt-3 text-base md:text-lg text-neutral-500 max-w-xl">Je m’intéresse à l’écologie autant qu’à la technique, et j’aimerais que mon métier serve aux deux.</p>
-                        <div class="mt-10 flex flex-wrap gap-3 accueil-actions">
-                            <a href="pdf/CV_Axel_PLAIS.pdf?v=2026-12-24-2" target="_blank" rel="noopener" class="inline-flex items-center px-5 py-3 bg-accent text-paper text-sm font-medium hover:bg-ink transition-colors">Télécharger mon CV<span class="sr-only"> (PDF, 85 Ko, nouvel onglet)</span></a>
-                        </div>
-                    </div>
-                    <div class="lg:col-span-4 w-full max-w-xs sm:max-w-sm mx-auto lg:max-w-none">
-                        <div>
-                            <div class="photo-frame relative overflow-hidden aspect-[4/5]">
-                                <picture><source srcset="img/perso/photo_axel.avif" type="image/avif"><source srcset="img/perso/photo_axel.webp" type="image/webp"><img width="800" height="1000" fetchpriority="high" decoding="async" src="img/perso/photo_axel.jpg" alt="Portrait d’Axel Plais" class="w-full h-full object-cover"></picture>
-                            </div>
-                        </div>
-                        <p class="mt-3 text-xs text-neutral-500">Portrait, Laval, 2026</p>
-                    </div>
-                </div>
+        <!-- ACCUEIL : couverture verte centrée, puis les trois projets sur un bandeau clair -->
+        <section id="accueil" class="couv">
+            <div class="couv-haut">
+                <h1>Axel Plais</h1>
+                <p class="couv-statut">Élève-ingénieur en 3<sup>e</sup> année à&nbsp;l’ESTACA, filière automobile.</p>
+                <p class="couv-phrase">Je m’intéresse à l’écologie autant qu’à la technique, et j’aimerais que mon métier serve aux deux.</p>
+                <a class="couv-cv" href="pdf/CV_Axel_PLAIS.pdf?v=2026-12-24-2" target="_blank" rel="noopener">Télécharger mon CV<span class="sr-only"> (PDF, 85 Ko, nouvel onglet)</span></a>
             </div>
+            <ul class="couv-projets">
+                <li><a href="hyce.html"><span><strong>Projet HYCE</strong><span>Rétrofit hydrogène, moteur Renault MR18</span></span><svg aria-hidden="true" viewBox="0 0 30 30"><path d="M2 15h25M17 5l10 10-10 10"/></svg></a></li>
+                <li><a href="stage-mcc.html"><span><strong>Stage chez Méhari Club Cassis</strong><span>Montage de bases roulantes</span></span><svg aria-hidden="true" viewBox="0 0 30 30"><path d="M2 15h25M17 5l10 10-10 10"/></svg></a></li>
+                <li><a href="projet-quart-avant.html"><span><strong>Boîtier de roue avant</strong><span>Projet de CAO, 3DExperience</span></span><svg aria-hidden="true" viewBox="0 0 30 30"><path d="M2 15h25M17 5l10 10-10 10"/></svg></a></li>
+            </ul>
         </section>
 
 
