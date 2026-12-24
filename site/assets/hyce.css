@@ -73,6 +73,25 @@
 .hy-prix strong { display: block; font-size: 1.25rem; font-weight: 600; line-height: 1.35; }
 .hy-prix span { display: block; margin-top: .25rem; font-size: .9375rem; color: var(--gris); }
 
+/* Bannière des prix : la photo sur toute la largeur, assombrie sous le texte */
+.hy-banniere { position: relative; display: grid; background: #000; }
+.hy-banniere picture { display: block; position: absolute; inset: 0; }
+.hyce .hy-banniere img { height: 100%; object-fit: cover; object-position: 50% 40%; }
+.hy-banniere picture::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(rgba(0, 0, 0, .3), rgba(0, 0, 0, .85)); }
+.hy-banniere-texte { position: relative; display: flex; align-items: flex-end; min-height: min(48rem, 150vw); padding-block: 8rem 2rem; }
+/* La photo reste cliquable autour du texte, pour l'ouvrir en grand */
+.hy-banniere-texte { pointer-events: none; }
+.hy-banniere .page-wrap { width: 100%; }
+.hy-banniere .page-wrap > * { pointer-events: auto; }
+.hy-banniere .hy-titre { font-size: clamp(2.25rem, 6.2vw, 7rem); }
+.hy-banniere .hy-legende { margin-top: 1.25rem; }
+/* Téléphone : la photo entière en haut, le texte à la suite sur le noir */
+@media (max-width: 767px) {
+    .hy-banniere picture { bottom: auto; height: 62vw; }
+    .hy-banniere picture::after { background: linear-gradient(transparent 45%, #000); }
+    .hy-banniere-texte { min-height: 0; padding-top: 50vw; }
+}
+
 /* Pôles : le sponsoring sur bleu, le moteur sur noir */
 .hy-bleu { background: var(--bleu); --gris: #E4E4FF; }
 .hy-role { margin: 1rem 0 1.75rem; font-weight: 600; }
