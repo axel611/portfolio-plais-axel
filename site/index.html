@@ -24,7 +24,7 @@
     <link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/tailwind.css?v=2026-12-23b">
-    <link rel="stylesheet" href="assets/style.css?v=2026-12-24e">
+    <link rel="stylesheet" href="assets/style.css?v=2026-12-24f">
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Person","name":"Axel Plais","jobTitle":"Élève-ingénieur, filière automobile","alumniOf":{"@type":"CollegeOrUniversity","name":"ESTACA"},"email":"mailto:axel.plais@estaca.eu","url":"https://portfolio-plais-axel.axeplais.workers.dev/","image":"https://portfolio-plais-axel.axeplais.workers.dev/img/partage.png","sameAs":["https://www.linkedin.com/in/axel-plais-408740374/"]}
     </script>
@@ -148,10 +148,19 @@
         </section>
 
         <!-- 02 PARCOURS : la frise, de la prépa aux projets -->
-        <section id="experiences" class="py-16 md:py-24 px-5 md:px-12">
-            <div class="page-wrap">
-                <h2 class="font-serif font-semibold tracking-tight text-5xl md:text-7xl leading-[.95] text-ink mb-12 md:mb-16">Des études au métier d’ingénieur</h2>
-
+        <section id="experiences">
+            <div class="banniere banniere-verte px-5 md:px-12">
+                <picture>
+                    <source type="image/avif" srcset="img/accueil/route-1200.avif 1200w, img/accueil/route.avif 2400w" sizes="(min-width: 768px) 66vw, 100vw">
+                    <source type="image/webp" srcset="img/accueil/route-1200.webp 1200w, img/accueil/route.webp 2400w" sizes="(min-width: 768px) 66vw, 100vw">
+                    <img src="img/accueil/route.jpg" alt="" width="2400" height="1352" loading="lazy" decoding="async">
+                </picture>
+                <div class="page-wrap">
+                    <h2 class="font-serif font-semibold tracking-tight">Des études au métier d’ingénieur</h2>
+                </div>
+            </div>
+            <div class="px-5 md:px-12"><p class="page-wrap banniere-credit">Photo&nbsp;: <a href="https://unsplash.com/photos/winding-road-through-skye-hills-IHKBF23A_iw" target="_blank" rel="noopener">v2osk, Unsplash<span class="sr-only"> (nouvel onglet)</span></a></p></div>
+            <div class="px-5 md:px-12 py-16 md:py-24"><div class="page-wrap">
                 <ol class="frise">
                     <!-- Prépa -->
                     <li class="etape">
@@ -285,7 +294,7 @@
                         </div>
                     </li>
                 </ol>
-            </div>
+            </div></div>
         </section>
 
     </main>

@@ -297,6 +297,19 @@ html { scroll-padding-top: 5.5rem; }
 @media (min-width: 768px) { .banniere { padding-block: 9rem 6rem; } }
 @media (min-width: 1024px) { .banniere-texte { grid-template-columns: 7fr 5fr; margin-top: 3.5rem; } }
 
+/* Variante verte : aplat vert à gauche, fondu vers la photo à droite (en bas vers le haut sur téléphone) */
+.banniere-verte { display: flex; align-items: flex-end; min-height: 30rem; padding-block: 5rem 3rem; background: var(--accent); }
+.banniere-verte .page-wrap { width: 100%; }
+.banniere-verte picture { bottom: 30%; }
+.banniere-verte img { object-position: 100% 72%; }
+.banniere-verte picture::after { background: linear-gradient(rgba(31, 92, 58, .1), rgba(31, 92, 58, .25) 40%, #1F5C3A 98%); }
+.banniere-verte h2 { max-width: 8.6em; font-size: clamp(3rem, 6vw, 7.25rem); }
+@media (min-width: 768px) {
+    .banniere-verte { align-items: center; min-height: 36rem; padding-block: 5rem; }
+    .banniere-verte picture { bottom: 0; left: 34%; }
+    .banniere-verte picture::after { background: linear-gradient(90deg, #1F5C3A 1.5%, rgba(31, 92, 58, .94) 11%, rgba(31, 92, 58, .74) 26%, rgba(31, 92, 58, .3) 48%, rgba(31, 92, 58, .05) 77%); }
+}
+
 .reperes { border-top: 1px solid var(--ink); }
 .reperes > div { padding: 1rem 0; border-bottom: 1px solid #D3D3CE; }
 .reperes dt { font-weight: 500; color: var(--ink); }
